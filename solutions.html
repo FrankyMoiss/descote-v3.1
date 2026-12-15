@@ -1690,7 +1690,156 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 
 @media (max-width:980px){.net ul.two{row-gap:0}}
 </style>
-</head>
+<style>
+
+.menu-list summary[aria-current]{color:var(--red)}
+@media (hover:hover) and (min-width:981px) and (min-height:560px){
+  .menu-panel{overflow:visible;max-height:none}
+  .menu-list details > ul{position:absolute;right:100%;top:-2px;bottom:0;width:100%;padding:14px 0 12px;background:#fff;
+    border-top:2px solid var(--red);border-right:1px solid var(--line);border-radius:0 0 0 var(--r);box-shadow:-18px 30px 50px rgba(35,31,32,.16)}
+  .menu-list details > summary .cv,.menu-list details[open] > summary .cv{transform:rotate(90deg)}
+}
+
+.fflip{cursor:default}
+.fflip-foot{justify-content:center;text-align:center}
+@media (hover:none){.fflip-foot{display:none}}
+
+
+.v31-anc{position:absolute;top:0;left:0;width:0;height:0}
+#explore{position:relative}
+
+#explore .xtabs > .tablist{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;width:100%;margin-bottom:52px}
+#explore .xtabs > .tablist [role=tab]{font-size:max(17px,min(1.55vw,22px));line-height:1.25;white-space:normal;text-align:center}
+@media (min-width:981px){
+  #explore .xtabs > .tablist [role=tab]{padding:25px 16px 24px !important}
+  #explore .xtabs > .tablist [role=tab][aria-selected="true"]{box-shadow:inset 0 3px 0 #FF2222,inset 0 0 0 1px var(--line) !important}
+}
+
+.msg3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.msg3 li{padding-right:30px}
+.msg3 b{display:block;font-weight:400;color:#FF2222;font-size:max(25px,min(2.1vw,30px));line-height:1.2;margin-bottom:8px}
+.msg3 span{display:block;color:var(--ink);font-size:max(18px,min(1.45vw,21px));line-height:1.42}
+#explore .tab-pane > .blk-v31-messages + .blk-list{margin-top:44px}
+#explore .blk-v31-messages + .blk-list > .blk-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+#tailor-made.blk-v31-tm .ptf-solo{margin-top:0}
+@media (max-width:980px){.msg3{grid-template-columns:1fr;gap:22px}.msg3 li{padding-right:0}}
+
+
+.ix-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ix-row li{background:#fff;color:#231F20;border:1px solid rgba(35,31,32,.09);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:26px 20px 20px}
+.ix-row svg{display:block;width:min(64%,230px);height:auto;overflow:visible;fill:none;stroke:#FF2222;stroke-width:1.35;stroke-linejoin:round;color:#FF2222;--pic-bg:#fff}
+.ix-row span{font-size:max(17px,min(1.45vw,21px));line-height:1.25;font-weight:500;text-align:center}
+.blk-v31-interchange .lead{margin-top:28px;font-size:max(19px,min(1.6vw,23px));line-height:1.5;color:var(--ink)}
+@media (min-width:981px){.ix-row li{margin:0 -1px 0 0}.blk-v31-interchange .lead{max-width:none;width:calc(100% * 4 / 6)}}
+@media (min-width:981px){.panel.ip:has(.blk-v31-interchange) > .wrap > .inner{padding-top:52px !important}}
+@media (max-width:980px){.ix-row li + li{border-left:0}}
+@media (max-width:640px){.ix-row li{padding:20px 8px 14px;gap:12px}.ix-row svg{width:78%;stroke-width:1.8}.ix-row span{font-size:calc(15px)}}
+
+
+.dm-l{display:flex;align-items:center;height:28px;margin:0;font-size:calc(15.5px);font-weight:500;line-height:1;color:var(--ink)}
+.dm-l::before{content:"";border-style:solid;border-width:7px 4.5px 0;border-color:#FF2222 transparent transparent;margin-right:9px}
+.dm-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.dm .dm-c{height:74px;grid-column:span 2}
+.dm .n2 .dm-c{grid-column:span 3}
+.dm .n6 .dm-c{grid-column:span 1;height:128px}
+.dm .cf-front{justify-content:flex-start;gap:20px;padding:8px 22px;color:#231F20}
+.dm-p{flex:none;display:flex;align-items:center;gap:7px;line-height:0}
+.dm-p svg{display:block;height:44px;width:auto;overflow:visible;fill:none;stroke:#231F20;stroke-width:1.5;stroke-linejoin:round;color:#231F20;--pic-bg:#fff}
+.dm-p svg.pk-ball,.dm-p svg.pk-plug,.dm-p svg.pk-gate{height:38px}
+.dm-p.multi svg{height:32px}
+.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
+.dm-t{min-width:0}
+.cf-front > .dm-t.seul b{font-size:calc(19.5px)}
+.dm-t b{display:block;font-weight:500;font-size:calc(18px);line-height:1.25;color:#231F20}
+.dm-t i{display:block;font-style:normal;font-size:calc(15.5px);line-height:1.3;color:#231F20;margin-top:2px}
+.dm .cf-back{flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;padding:4px 18px;overflow:hidden}
+.dm .cf-back img{flex:none;height:62px;width:auto;border-radius:0}
+.dm .cf-back p{margin:0;font-size:calc(16px * var(--cf-k,1));line-height:1.35;color:#231F20;text-align:left;hyphens:manual}
+.dm .cf-back sup{font-size:.72em;line-height:0;vertical-align:.45em}
+.dm .n6{margin-top:12px}
+.dm .n6 .cf-front{flex-direction:column;justify-content:center;gap:12px;padding:10px 8px;text-align:center}
+.dm .n6 .dm-p svg{height:30px}
+.dm .n6 .dm-p svg.pk-gate{height:22px}
+.dm .n6 .dm-p.multi{gap:6px}
+.dm .n6 .dm-p.multi svg{height:21px}.dm .n6 .dm-p.multi svg.pk-gate{height:16px}.dm .n6 .dm-p.multi svg.pk-check{height:17px}
+.dm .n6 .dm-t b{font-size:calc(15.5px)}
+.dm .n6 .cf-back{padding:8px 10px 8px 11px}
+.dm .n6 .cf-back h4{margin:0 0 4px;font-size:calc(13px * var(--cf-k,1));font-weight:500;line-height:1.2;color:#231F20}
+.dm .n6 .cf-back p{font-size:calc(14.5px * var(--cf-k,1));line-height:1.32}
+#manufacturing-range .ptf-solo{margin-top:34px}
+
+@media (min-width:981px){html:not([data-mode="nuit"]) .dm-l{background:#fff content-box;padding:0 0 0 1px}}
+
+@media (hover:none),(max-width:980px){
+  .dm .dm-c,.dm .n6 .dm-c{height:auto;perspective:none;margin:0 -1px -1px 0}
+  .dm .dm-c .cf-in,.dm .dm-c:hover .cf-in,.dm .dm-c:focus .cf-in,.dm .dm-c:focus-within .cf-in{transform:none;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(35,31,32,.09)}
+  .dm .cf-front,.dm .cf-back{position:relative;inset:auto;transform:none;-webkit-backface-visibility:visible;backface-visibility:visible;border:0;background:none}
+  .dm .cf-front{flex:none;min-height:60px;padding:12px 16px 4px;gap:14px}
+  .dm .cf-back{flex:1;align-items:flex-start;padding:2px 16px 14px;overflow:visible}
+  .dm .cf-back p{font-size:calc(15.5px)}
+  .dm .n6 .cf-front{flex-direction:row;justify-content:flex-start;text-align:left;gap:12px;padding:14px 14px 4px;min-height:56px}
+  .dm .n6 .cf-back{padding:2px 14px 14px}
+  .dm .n6 .cf-back h4,.dm .dm-t i{display:none}
+  .dm .n6 .cf-back p{font-size:calc(15px)}
+  .dm-l{height:38px;padding-top:6px;font-size:calc(16.5px)}
+  .dm .n6{margin-top:18px}
+}
+@media (max-width:980px){.dm .n6 .dm-c{grid-column:span 2}}
+@media (max-width:640px){.dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-c,.dm .n2 .dm-c,.dm .n6 .dm-c{grid-column:auto}}
+
+
+.i31-sec .i31-sub{font-size:20px;font-weight:500;line-height:1.3;color:var(--ink);margin:34px 0 16px}
+.i31-sec .i31-cases{margin-top:0}
+
+.i31-cases .lcard{padding:26px 28px;min-height:150px;gap:10px}
+.i31-cases .lcard h3{font-size:24px;font-weight:500;line-height:1.25}
+.i31-cases .lcard p{font-size:19px;line-height:1.5}
+
+html body .i31-more .lcard{background:var(--red);border-color:var(--red);color:#fff;justify-content:center}
+html body.is-inner .i31-more a.lcard,html body.is-inner .i31-more a.lcard h3,html body.is-inner .i31-more a.lcard p{color:#fff}
+html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
+.i31-more .lcard p{font-weight:500}
+@media (min-width:981px){
+  .i31-cases > li.i31-more.s3{grid-column:span 3}
+  .i31-cases > li.i31-more.s3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}
+}
+.i31-sec .mosaic{margin-top:48px}
+
+.i31-fl-wrap{margin-top:44px}
+.i31-fl-t{font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:12px}
+.i31-fl{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;padding:0}
+.i31-fl li{margin:0 -1px -1px 0}
+.i31-fl a{display:flex;align-items:center;gap:14px;height:100%;padding:10px 14px;border:1px solid var(--line);background:#fff;color:#231F20;transition:background-color .2s}
+.i31-fl a:hover{background:#F5F5F5}
+.i31-fl svg.tile{width:44px;height:44px;margin:0;flex:0 0 44px}
+.i31-fl svg.tile rect{stroke:#231F20}
+.i31-fl svg.tile text{fill:#231F20}
+.i31-fl svg.tile .s{fill:var(--red)}
+.i31-fl span{font-size:18px;font-weight:500;line-height:1.2}
+@media (min-width:981px){.i31-fl{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.i31-lit{margin-top:52px}
+.i31-lit .i31-sub{margin-top:0}
+.blk-i31band .i31-fl-wrap{margin-top:56px}
+
+
+.figures.figs-xl .fig-n b{font-size:clamp(60px,6.6vw,96px)}
+.figures.figs-xl .fig-n span{font-size:clamp(21px,1.65vw,26px);line-height:1.4;max-width:30ch;color:var(--ink)}
+@media (max-width:980px){.figures.figs-xl .fig-n span{font-size:22px}}
+
+@media (min-width:981px){.callout-red.cert-line{margin-left:-40px;padding-left:36px}}
+
+.iqf-req{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0}
+.iqf-req label{position:relative;display:block;width:calc(100% + 1px);margin:0}
+.iqf-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.iqf-req span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
+  font-size:17px;font-weight:500;color:#231F20;background:#fff;border:1px solid rgba(35,31,32,.18);transition:background .15s,color .15s,border-color .15s}
+.iqf-req label:hover span{border-color:#FF2222;color:#FF2222}
+.iqf-req input:checked + span{background:#FF2222;border-color:#FF2222;color:#fff}
+.iqf-req label:has(input:checked){z-index:1}
+.iqf-req input:focus-visible + span{outline:2px solid #FF2222;outline-offset:2px}
+@media (max-width:980px){.iqf-req{grid-template-columns:repeat(2,minmax(0,1fr))}.iqf-req label:nth-child(n+3){margin-top:-1px}}
+@media (max-width:480px){.iqf-req{grid-template-columns:minmax(0,1fr)}.iqf-req label + label{margin-top:-1px}}
+</style></head>
 <body class="is-inner">
 <a class="skip" href="#top">Skip to content</a>
 
@@ -1711,25 +1860,22 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <nav class="menu-panel" id="menu-panel" hidden aria-label="Menu">
       <ul class="menu-list">
         <li><details>
-          <summary>Solutions<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="solutions.html">All solutions</a></li><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li></ul>
+          <summary data-hub="solutions.html">Solutions<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li></ul>
         </details></li>
         <li><a href="catalogue.html">Valve range</a></li>
+        <li><a href="fluids.html">Fluids &amp; applications</a></li>
         <li><details>
-          <summary>Fluids &amp; applications<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="fluids.html">All fluids &amp; applications</a></li><li><a href="fluid-chlorine.html">Chlorine related</a></li><li><a href="fluid-fluorine.html">Fluorine related</a></li><li><a href="fluid-cn.html">Cyanide related</a></li><li><a href="fluid-other.html">Other critical applications</a></li></ul>
+          <summary data-hub="industries.html">Industries<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li><a href="industries.html#chemicals">Chemicals</a></li><li><a href="industries.html#agrochemicals">Agrochemicals</a></li><li><a href="industries.html#petrochemicals">Petrochemicals</a></li><li><a href="industry-nuclear.html">Nuclear</a></li></ul>
         </details></li>
         <li><details>
-          <summary>Industries<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="industries.html">All industries</a></li><li><a href="industry-chemicals.html">Chemicals</a></li><li><a href="industry-agrochemicals.html">Agrochemicals</a></li><li><a href="industry-petrochemicals.html">Petrochemicals</a></li><li><a href="industry-nuclear.html">Nuclear</a></li></ul>
+          <summary data-hub="resources.html">Resources<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li><a href="case-studies.html">Case studies</a></li><li><a href="quality-certification.html">Certifications &amp; approvals</a></li><li><a href="literature.html">Literature</a></li><li><a href="faq.html">FAQ</a></li></ul>
         </details></li>
         <li><details>
-          <summary>Resources<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="resources.html">All resources</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="quality-certification.html">Certifications &amp; approvals</a></li><li><a href="literature.html">Literature</a></li><li><a href="faq.html">FAQ</a></li></ul>
-        </details></li>
-        <li><details>
-          <summary>descote<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="descote.html">All about descote</a></li><li><a href="company.html">Company</a></li><li><a href="globally.html">Globally</a></li><li><a href="after-sales.html">After sales</a></li><li><a href="join-us.html">Join us</a></li></ul>
+          <summary data-hub="descote.html">descote<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li><a href="company.html">Company</a></li><li><a href="globally.html">Globally</a></li><li><a href="after-sales.html">After sales</a></li><li><a href="join-us.html">Join us</a></li></ul>
         </details></li>
         <li><a href="inquiry.html">Inquiry</a></li>
       </ul>
@@ -1766,7 +1912,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-text media-row flip" id="pre-engineered"><div class="media"><figure class="fig photo"><img src="assets/pre-engineered-team.jpg" alt="Engineers in coveralls reviewing a valve drawing with a descote expert" loading="lazy" width="824" height="824"></figure></div><div class="copy"><h2 class="blk-title bicolor"><span class="t1">Pre-engineered solutions</span> <span class="t2">for critical fluid applications</span></h2><p class="lead lead-1">descote offers a comprehensive range of valve solutions engineered specifically for highly hazardous fluids and critical environments. Pre-engineered does not mean off the shelf: we start from a field-proven design and adapt it to your needs.</p><ul class="spec"><li>Precisely adapted to your applications and fluids, for safe and efficient operation</li><li>Engineered to your requirements for materials, norms and international standards</li><li>Built to withstand the toughest environmental constraints</li></ul><div class="callout-red"><h3>Face-to-face replacement of ball, plug &amp; gate valves</h3><p>descote offers a full range of valves that are fully interchangeable with ball, plug and gate valves, with no piping modifications required.</p><div class="callout-icons"><svg viewBox="0 0 40 26" class="pk-gate" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/></svg><svg viewBox="0 0 40 26" class="pk-ball" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/><circle cx="20" cy="13" r="6.5" fill="var(--pic-bg,#fff)"/></svg><svg viewBox="0 0 40 26" class="pk-plug" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/><rect x="14" y="7" width="12" height="12" fill="var(--pic-bg,#fff)"/></svg></div></div><p class="links"><a class="more" href="company.html#inside">Inside our Feyzin factory<span aria-hidden="true">&nbsp;→</span></a></p></div></div>
+<div class="blk blk-tabgroup" id="explore"><span id="pre-engineered" class="v31-anc"></span><h2 class="blk-title bicolor inline"><span class="t1">Explore our</span> <span class="t2">solutions</span></h2><div class="tabs xtabs" data-tabs><div class="tablist" role="tablist" aria-label="Explore our solutions"><button type="button" role="tab" id="explore-t0" aria-controls="explore-p0" aria-selected="true">Valves by category</button><button type="button" role="tab" id="explore-t1" aria-controls="explore-p1" aria-selected="false" tabindex="-1">Fluid transfer / Jet &amp; Ejectors</button></div><div class="tab-pane" role="tabpanel" id="explore-p0" aria-labelledby="explore-t0"><div class="blk blk-v31-messages" id="bellows"><h2 class="blk-title bicolor"><span class="t1">descote bellows sealed globe valves</span> <span class="t2">for uncompromised safety and reliability</span></h2><ul class="msg3"><li><b>Reliability</b><span>Bellows sealed globe valve: a metal barrier, with zero stem leakage.</span></li><li><b>Performance</b><span>High performance in terms of seat leakage, with a reliable shut-off.</span></li><li><b>Operability</b><span>Highly reliable in terms of operability: smooth, durable and tool-free operation.</span></li></ul></div><div class="blk blk-list"><h2 class="blk-title">Valves by category</h2><ul class="ptiles n4"><li><a class="ptile" href="solution-process-piping.html"><div class="ph"><img src="assets/pe-process.jpg" alt="Yellow-painted descote globe valves with flow meters on a process line" loading="lazy" width="480" height="640"></div><div class="tx"><h3>Process / Piping</h3><p>Bellows sealed globe valves Model 2100B and Model 2500, manual, actuated or control, and lift check valves Model 8000.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="solution-instrumentation.html"><div class="ph"><img src="assets/instrumentation-positioner.jpg" alt="Valve positioner and air filter regulator on an actuated descote valve" loading="lazy" width="2560" height="1440"></div><div class="tx"><h3>Instrumentation</h3><p>Model 2020 bellows sealed globe valves for zero ppm leakage: isolation valves on sample bottles, in laboratories, pilot units or analysis lines.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="solution-storage.html"><div class="ph"><img src="assets/storage-tank-top.jpg" alt="descote valves mounted on top of a storage tank" loading="lazy" width="1200" height="956"></div><div class="tx"><h3>Storage</h3><p>The Dual Tek system: a bellows sealed angle isolation valve with an internal safety check valve, at the top or bottom of large tanks.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="solution-transport.html"><div class="ph"><img src="assets/pe-transport-wide.jpg" alt="Valves inside the protective housing of a rail tank car" loading="lazy" width="1600" height="900"></div><div class="tx"><h3>Transport</h3><p>Valves for ISO containers and for the tank cars and trailers used to transport hazardous fluids.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li></ul></div><div class="blk blk-more" id="full-range"><p class="links"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p></div></div><div class="tab-pane" role="tabpanel" id="explore-p1" aria-labelledby="explore-t1"><div class="blk blk-text media-row flip" id="fluid-transfer"><div class="media"><figure class="fig photo"><img src="assets/fx-site-operators.jpg" alt="descote technicians on site with a steam jet ejector" loading="lazy" width="824" height="822"></figure></div><div class="copy"><h2 class="blk-title">Fluid transfer / Jet &amp; Ejectors</h2><p class="lead lead-1">A different technology from our valves: steam jets and ejectors move fluids by suction, with no moving parts. We know exactly how to build them, but each one is made to order. You give us the fluid, the flow and the distance; we build the profile that fits. No stock: a proven design, sized for your process.</p><p class="links"><a class="more" href="solution-fluid-transfer.html">Discover fluid transfer<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
       </div>
     </div>
   </section>
@@ -1774,19 +1920,11 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-tabgroup" id="explore"><h2 class="blk-title bicolor inline"><span class="t1">Explore our</span> <span class="t2">solutions</span></h2><div class="tabs xtabs" data-tabs><div class="tablist" role="tablist" aria-label="Explore our solutions"><button type="button" role="tab" id="explore-t0" aria-controls="explore-p0" aria-selected="true">Valves by category</button><button type="button" role="tab" id="explore-t1" aria-controls="explore-p1" aria-selected="false" tabindex="-1">Fluid transfer / Jet &amp; Ejectors</button></div><div class="tab-pane" role="tabpanel" id="explore-p0" aria-labelledby="explore-t0"><div class="blk blk-text prose-blk" id="bellows"><h2 class="blk-title bicolor"><span class="t1">descote bellows sealed globe valves</span> <span class="t2">for uncompromised safety and reliability</span></h2><p class="lead lead-1">The descote bellows sealed globe valve is <strong>Best Available Technology</strong> (BAT): it guarantees production efficiency and absolute safety by providing zero stem leakage and zero molecule emission, thanks to its multi-layer metal bellows welded to stem and bonnet.</p><ul class="spec"><li><strong>Reliable shut-off</strong> and control are ensured through pressing rather than sliding, which avoids friction and jamming over time. This unique design also features no dead volume, preventing any hazardous chemical buildup.</li><li>Scale deposits are easily cut through by an innovative metal-to-metal knife-effect design.</li><li>The descote bellows sealed globe valve eliminates fugitive emissions and protects against fluid hammer effects.</li><li>Engineered with a heavy-duty construction and needle bearings, the valve ensures smooth, durable and tool-free operation, even in emergencies.</li><li>descote valves are fire resistant by design, ensuring maximum safety in high-risk environments.</li></ul><p class="links"><a class="more" href="solutions.html#manufacturing-range">Check our manufacturing range<span aria-hidden="true">&nbsp;→</span></a></p></div><div class="blk blk-list"><h2 class="blk-title">Valves by category</h2><ul class="ptiles n4"><li><a class="ptile" href="solution-process-piping.html"><div class="ph"><img src="assets/pe-process.jpg" alt="Yellow-painted descote globe valves with flow meters on a process line" loading="lazy" width="480" height="640"></div><div class="tx"><h3>Process / Piping</h3><p>Bellows sealed globe valves Model 2100B and Model 2500, manual, actuated or control, and lift check valves Model 8000.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="solution-instrumentation.html"><div class="ph"><img src="assets/instrumentation-positioner.jpg" alt="Valve positioner and air filter regulator on an actuated descote valve" loading="lazy" width="2560" height="1440"></div><div class="tx"><h3>Instrumentation</h3><p>Model 2020 bellows sealed globe valves for zero ppm leakage: isolation valves on sample bottles, in laboratories, pilot units or analysis lines.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="solution-storage.html"><div class="ph"><img src="assets/storage-tank-top.jpg" alt="descote valves mounted on top of a storage tank" loading="lazy" width="1200" height="956"></div><div class="tx"><h3>Storage</h3><p>The Dual Tek system: a bellows sealed angle isolation valve with an internal safety check valve, at the top or bottom of large tanks.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="solution-transport.html"><div class="ph"><img src="assets/pe-transport-wide.jpg" alt="Valves inside the protective housing of a rail tank car" loading="lazy" width="1600" height="900"></div><div class="tx"><h3>Transport</h3><p>Valves for ISO containers and for the tank cars and trailers used to transport hazardous fluids.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li></ul></div><div class="blk blk-more" id="full-range"><p class="links"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p></div><div class="blk blk-table" id="manufacturing-range"><h3 class="blk-title">Manufacturing range</h3><p class="lead">For the four valve categories above.</p><div class="cflip-grid mr-grid"><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 26" class="pk-gate" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/></svg></span><h3>Valve technology</h3></div><div class="cf-back"><h3>Valve technology</h3><p>Bellows sealed · Gland packed</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 26" class="pk-gate" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/></svg><svg viewBox="0 0 40 26" class="pk-ball" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/><circle cx="20" cy="13" r="6.5" fill="var(--pic-bg,#fff)"/></svg><svg viewBox="0 0 40 26" class="pk-plug" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/><rect x="14" y="7" width="12" height="12" fill="var(--pic-bg,#fff)"/></svg></span><h3>Replacements</h3></div><div class="cf-back"><h3>Replacements</h3><p>Gate valves · Ball valves · Plug valves</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 26" class="pk-gate" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/></svg><svg viewBox="0 0 40 40" class="pk-angle" aria-hidden="true"><path d="M1 1H30L16 24ZM39 9V39L16 24Z"/></svg><svg viewBox="0 0 34 40" class="pk-threeway" aria-hidden="true"><path d="M1 1H25L13 19.5ZM1 39H25L13 19.5ZM32.5 8V31.5L13 19.5Z"/></svg><svg viewBox="0 0 43 27" class="pk-check" aria-hidden="true"><circle cx="3" cy="3" r="2.4" fill="currentColor"/><path d="M3 3V25.5M3 3L36 23.5M41 3V25.5"/><path d="M41 25.5L32.5 25.3L36.2 19.6Z" fill="currentColor"/></svg></span><h3>Valve type</h3></div><div class="cf-back"><h3>Valve type</h3><p>Straight · Angle · 3-way change-over · Check valve</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 38" class="pk-manual" aria-hidden="true"><path d="M1 13L39 37V13L1 37Z"/></svg><svg viewBox="0 0 40 38" class="pk-onoff" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/></svg><svg viewBox="0 0 40 38" class="pk-motor" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/><text x="20" y="10.6" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor" stroke="none">M</text></svg><svg viewBox="0 0 40 38" class="pk-hydraulic" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/><text x="20" y="10.6" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor" stroke="none">H</text></svg><svg viewBox="0 0 40 40" class="pk-control" aria-hidden="true"><path d="M1 15L39 39V15L1 39ZM20 27V11M9 11A11 10 0 0 1 31 11Z"/></svg></span><h3>Valve function</h3></div><div class="cf-back"><h3>Valve function</h3><p>Manual · On-off actuated · Control</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-materials" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="3"/><path d="M1 9L9 1M1 17L17 1M1 25L25 1M1 33L33 1M3 39L39 3M11 39L39 11M19 39L39 19M27 39L39 27M35 39L39 35" stroke-width="1.1"/></svg></span><h3>Materials</h3></div><div class="cf-back"><h3>Materials</h3><p>CS · LTCS · SS · Monel · Inconel · Incoloy · Hastelloy · Nickel</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-dimensions" aria-hidden="true"><path d="M7 1H35A4 4 0 0 1 39 5V35A4 4 0 0 1 35 39H32M23 39H11A4 4 0 0 1 7 35V22M7 13V5A4 4 0 0 1 11 1"/><path d="M3 22H11L7 16ZM23 35V43L29 39Z" fill="currentColor" stroke="none"/></svg></span><h3>Dimensions</h3></div><div class="cf-back"><h3>Dimensions</h3><p>DN15 (½&quot;) to DN400 (16&quot;), up to DN600 (24&quot;)</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-rating" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="5"/><path d="M8 27A13 13 0 1 1 32 27"/><path d="M20 10V13M11.5 13.5L13.5 15.5M28.5 13.5L26.5 15.5M8.5 21H11M31.5 21H29" stroke-width="1.2"/><path d="M20 25L24 15"/><circle cx="20" cy="25" r="2.2"/></svg></span><h3>Rating</h3></div><div class="cf-back"><h3>Rating</h3><p>ISO PN25 (150 lbs) to ISO PN250 (1500 lbs); from vacuum, up to ISO PN420 (2500 lbs)</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-temperature" aria-hidden="true"><path d="M16.5 25V6A3.5 3.5 0 0 1 23.5 6V25A7 7 0 1 1 16.5 25Z"/><circle cx="20" cy="30.5" r="3.2" fill="currentColor"/><path d="M20 28V12M27 6H31M27 10H31M27 14H31" stroke-width="1.2"/></svg></span><h3>Temperature</h3></div><div class="cf-back"><h3>Temperature</h3><p>−101 °C (−150 °F) to 400 °C (750 °F); from −196 °C (−320 °F), up to 800 °C (1500 °F)</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-ends" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="3"/><path d="M27 1V13H17V27H27V39" /></svg></span><h3>Connections</h3></div><div class="cf-back"><h3>Connections</h3><p>BW · Flanged · SW · Special</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-sealing" aria-hidden="true"><path d="M1 4H14V15.5H1ZM26 4H39V15.5H26ZM1 24.5H14V36H1ZM26 24.5H39V36H26Z"/><circle cx="7.5" cy="20" r="3.4" fill="currentColor"/><circle cx="32.5" cy="20" r="3.4" fill="currentColor"/></svg></span><h3>Sealing type</h3></div><div class="cf-back"><h3>Sealing type</h3><p>Simple · Welded lips · Leak detection · Secured leak detection</p></div></div></article><article class="cflip mr" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="mr-pics"><svg viewBox="0 0 40 40" class="pk-spec" aria-hidden="true"><path d="M6 1H26L34 9V39H6Z"/><path d="M26 1V9H34"/><path d="M11 17L13.2 19.2L17 15M11 25L13.2 27.2L17 23M11 33L13.2 35.2L17 31" stroke-width="1.3"/><path d="M21 17.5H29M21 25.5H29M21 33.5H29" stroke-width="1.2"/></svg></span><h3>Other construction &amp; specific requirements</h3></div><div class="cf-back"><h3>Other construction &amp; specific requirements</h3><p>Special designs, connections, packing, marking and painting</p></div></div></article></div></div></div><div class="tab-pane" role="tabpanel" id="explore-p1" aria-labelledby="explore-t1"><div class="blk blk-text media-row flip" id="fluid-transfer"><div class="media"><figure class="fig photo"><img src="assets/fx-site-operators.jpg" alt="descote technicians on site with a steam jet ejector" loading="lazy" width="824" height="822"></figure></div><div class="copy"><h2 class="blk-title">Fluid transfer / Jet &amp; Ejectors</h2><p class="lead lead-1">A different technology from our valves: steam jets and ejectors move fluids by suction, with no moving parts. We know exactly how to build them, but each one is made to order. You give us the fluid, the flow and the distance; we build the profile that fits. No stock: a proven design, sized for your process.</p><p class="links"><a class="more" href="solution-fluid-transfer.html">Discover fluid transfer<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
+<div class="blk blk-v31-tm" id="tailor-made"><div class="ptf-pair ptf-solo"><a class="ptf ptf-tm" href="solution-tailor-made.html"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3>Tailor-made engineering</h3><p>When no standard solution fits: a new valve developed with you, from calculations to qualification, entirely in-house.</p><p class="ptf-go">See how we engineer it<span aria-hidden="true">&nbsp;→</span></p></div></div></a></div></div>
       </div>
     </div>
   </section>
-  <section class="panel section ip soft">
-    <div class="wrap">
-      <div class="grid-lines" aria-hidden="true"></div>
-      <div class="inner">
-<div class="blk blk-text prose-blk" id="tailor-made"><h2 class="blk-title">Tailor-made engineering</h2><p class="lead lead-1">When no standard solution fits, our engineers develop a new valve with you, from calculations to qualification, entirely in-house.</p><p class="links"><a class="more" href="solution-tailor-made.html">Discover tailor-made engineering<span aria-hidden="true">&nbsp;→</span></a></p></div>
-      </div>
-    </div>
-  </section>
-  <section class="panel section ip final">
+  <section class="panel section ip soft final">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
@@ -1870,6 +2008,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     if(open){ /* page courante signalée, sa rubrique ouverte */
       var here=location.pathname.split('/').pop()||'index.html';
       panel.querySelectorAll('.menu-list a[href="'+here+'"]').forEach(function(a){a.setAttribute('aria-current','page');var d=a.closest('details');if(d)d.open=true;});
+      panel.querySelectorAll('summary[data-hub="'+here+'"]').forEach(function(sm){sm.setAttribute('aria-current','page');sm.parentNode.open=true;});
     }
     if(window.innerWidth<=980){document.body.style.overflow=open?'hidden':'';}
   }
@@ -1883,12 +2022,23 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
         if(d.open) panel.querySelectorAll('details').forEach(function(o){ if(o!==d) o.open=false; });
       });
     });
+    // 15/12/2026 (visio, Nye [1:29:30]) : à la souris, les sous-menus apparaissent au passage, sans cliquer, en restant sur la page
+    var sides=window.matchMedia('(hover:hover) and (min-width:981px) and (min-height:560px)'), wait=0;
+    panel.querySelectorAll('.menu-list > li').forEach(function(li){
+      var d=li.querySelector('details');
+      li.addEventListener('mouseenter',function(){
+        if(!sides.matches) return; clearTimeout(wait);
+        wait=setTimeout(function(){ if(d) d.open=true; else panel.querySelectorAll('details[open]').forEach(function(o){ o.open=false; }); },70);
+      });
+      if(d) d.querySelector('summary').addEventListener('focus',function(){ if(sides.matches) d.open=true; });   // clavier
+    });
     panel.querySelectorAll('details > summary').forEach(function(sm){
-      sm.addEventListener('click',function(){
-        var hub=sm.parentNode.querySelector('a.all'); if(!hub) return;
-        var here=location.pathname.split('/').pop()||'index.html', to=hub.getAttribute('href');
-        if(to===here) return;
-        try{ sessionStorage.setItem('descote-menu-hub',to); }catch(e){}
+      sm.addEventListener('click',function(e){
+        var to=sm.getAttribute('data-hub'); if(!to) return;
+        var here=location.pathname.split('/').pop()||'index.html';
+        if(to===here){ if(sides.matches){ e.preventDefault(); setMenu(false); } return; }
+        if(sides.matches) e.preventDefault();   // à la souris, la liste est déjà visible : on ouvre juste la page
+        else try{ sessionStorage.setItem('descote-menu-hub',to); }catch(x){}
         location.href=to;
       });
     });

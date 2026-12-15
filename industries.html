@@ -1690,7 +1690,156 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 
 @media (max-width:980px){.net ul.two{row-gap:0}}
 </style>
-</head>
+<style>
+
+.menu-list summary[aria-current]{color:var(--red)}
+@media (hover:hover) and (min-width:981px) and (min-height:560px){
+  .menu-panel{overflow:visible;max-height:none}
+  .menu-list details > ul{position:absolute;right:100%;top:-2px;bottom:0;width:100%;padding:14px 0 12px;background:#fff;
+    border-top:2px solid var(--red);border-right:1px solid var(--line);border-radius:0 0 0 var(--r);box-shadow:-18px 30px 50px rgba(35,31,32,.16)}
+  .menu-list details > summary .cv,.menu-list details[open] > summary .cv{transform:rotate(90deg)}
+}
+
+.fflip{cursor:default}
+.fflip-foot{justify-content:center;text-align:center}
+@media (hover:none){.fflip-foot{display:none}}
+
+
+.v31-anc{position:absolute;top:0;left:0;width:0;height:0}
+#explore{position:relative}
+
+#explore .xtabs > .tablist{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;width:100%;margin-bottom:52px}
+#explore .xtabs > .tablist [role=tab]{font-size:max(17px,min(1.55vw,22px));line-height:1.25;white-space:normal;text-align:center}
+@media (min-width:981px){
+  #explore .xtabs > .tablist [role=tab]{padding:25px 16px 24px !important}
+  #explore .xtabs > .tablist [role=tab][aria-selected="true"]{box-shadow:inset 0 3px 0 #FF2222,inset 0 0 0 1px var(--line) !important}
+}
+
+.msg3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.msg3 li{padding-right:30px}
+.msg3 b{display:block;font-weight:400;color:#FF2222;font-size:max(25px,min(2.1vw,30px));line-height:1.2;margin-bottom:8px}
+.msg3 span{display:block;color:var(--ink);font-size:max(18px,min(1.45vw,21px));line-height:1.42}
+#explore .tab-pane > .blk-v31-messages + .blk-list{margin-top:44px}
+#explore .blk-v31-messages + .blk-list > .blk-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+#tailor-made.blk-v31-tm .ptf-solo{margin-top:0}
+@media (max-width:980px){.msg3{grid-template-columns:1fr;gap:22px}.msg3 li{padding-right:0}}
+
+
+.ix-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ix-row li{background:#fff;color:#231F20;border:1px solid rgba(35,31,32,.09);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:26px 20px 20px}
+.ix-row svg{display:block;width:min(64%,230px);height:auto;overflow:visible;fill:none;stroke:#FF2222;stroke-width:1.35;stroke-linejoin:round;color:#FF2222;--pic-bg:#fff}
+.ix-row span{font-size:max(17px,min(1.45vw,21px));line-height:1.25;font-weight:500;text-align:center}
+.blk-v31-interchange .lead{margin-top:28px;font-size:max(19px,min(1.6vw,23px));line-height:1.5;color:var(--ink)}
+@media (min-width:981px){.ix-row li{margin:0 -1px 0 0}.blk-v31-interchange .lead{max-width:none;width:calc(100% * 4 / 6)}}
+@media (min-width:981px){.panel.ip:has(.blk-v31-interchange) > .wrap > .inner{padding-top:52px !important}}
+@media (max-width:980px){.ix-row li + li{border-left:0}}
+@media (max-width:640px){.ix-row li{padding:20px 8px 14px;gap:12px}.ix-row svg{width:78%;stroke-width:1.8}.ix-row span{font-size:calc(15px)}}
+
+
+.dm-l{display:flex;align-items:center;height:28px;margin:0;font-size:calc(15.5px);font-weight:500;line-height:1;color:var(--ink)}
+.dm-l::before{content:"";border-style:solid;border-width:7px 4.5px 0;border-color:#FF2222 transparent transparent;margin-right:9px}
+.dm-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.dm .dm-c{height:74px;grid-column:span 2}
+.dm .n2 .dm-c{grid-column:span 3}
+.dm .n6 .dm-c{grid-column:span 1;height:128px}
+.dm .cf-front{justify-content:flex-start;gap:20px;padding:8px 22px;color:#231F20}
+.dm-p{flex:none;display:flex;align-items:center;gap:7px;line-height:0}
+.dm-p svg{display:block;height:44px;width:auto;overflow:visible;fill:none;stroke:#231F20;stroke-width:1.5;stroke-linejoin:round;color:#231F20;--pic-bg:#fff}
+.dm-p svg.pk-ball,.dm-p svg.pk-plug,.dm-p svg.pk-gate{height:38px}
+.dm-p.multi svg{height:32px}
+.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
+.dm-t{min-width:0}
+.cf-front > .dm-t.seul b{font-size:calc(19.5px)}
+.dm-t b{display:block;font-weight:500;font-size:calc(18px);line-height:1.25;color:#231F20}
+.dm-t i{display:block;font-style:normal;font-size:calc(15.5px);line-height:1.3;color:#231F20;margin-top:2px}
+.dm .cf-back{flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;padding:4px 18px;overflow:hidden}
+.dm .cf-back img{flex:none;height:62px;width:auto;border-radius:0}
+.dm .cf-back p{margin:0;font-size:calc(16px * var(--cf-k,1));line-height:1.35;color:#231F20;text-align:left;hyphens:manual}
+.dm .cf-back sup{font-size:.72em;line-height:0;vertical-align:.45em}
+.dm .n6{margin-top:12px}
+.dm .n6 .cf-front{flex-direction:column;justify-content:center;gap:12px;padding:10px 8px;text-align:center}
+.dm .n6 .dm-p svg{height:30px}
+.dm .n6 .dm-p svg.pk-gate{height:22px}
+.dm .n6 .dm-p.multi{gap:6px}
+.dm .n6 .dm-p.multi svg{height:21px}.dm .n6 .dm-p.multi svg.pk-gate{height:16px}.dm .n6 .dm-p.multi svg.pk-check{height:17px}
+.dm .n6 .dm-t b{font-size:calc(15.5px)}
+.dm .n6 .cf-back{padding:8px 10px 8px 11px}
+.dm .n6 .cf-back h4{margin:0 0 4px;font-size:calc(13px * var(--cf-k,1));font-weight:500;line-height:1.2;color:#231F20}
+.dm .n6 .cf-back p{font-size:calc(14.5px * var(--cf-k,1));line-height:1.32}
+#manufacturing-range .ptf-solo{margin-top:34px}
+
+@media (min-width:981px){html:not([data-mode="nuit"]) .dm-l{background:#fff content-box;padding:0 0 0 1px}}
+
+@media (hover:none),(max-width:980px){
+  .dm .dm-c,.dm .n6 .dm-c{height:auto;perspective:none;margin:0 -1px -1px 0}
+  .dm .dm-c .cf-in,.dm .dm-c:hover .cf-in,.dm .dm-c:focus .cf-in,.dm .dm-c:focus-within .cf-in{transform:none;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(35,31,32,.09)}
+  .dm .cf-front,.dm .cf-back{position:relative;inset:auto;transform:none;-webkit-backface-visibility:visible;backface-visibility:visible;border:0;background:none}
+  .dm .cf-front{flex:none;min-height:60px;padding:12px 16px 4px;gap:14px}
+  .dm .cf-back{flex:1;align-items:flex-start;padding:2px 16px 14px;overflow:visible}
+  .dm .cf-back p{font-size:calc(15.5px)}
+  .dm .n6 .cf-front{flex-direction:row;justify-content:flex-start;text-align:left;gap:12px;padding:14px 14px 4px;min-height:56px}
+  .dm .n6 .cf-back{padding:2px 14px 14px}
+  .dm .n6 .cf-back h4,.dm .dm-t i{display:none}
+  .dm .n6 .cf-back p{font-size:calc(15px)}
+  .dm-l{height:38px;padding-top:6px;font-size:calc(16.5px)}
+  .dm .n6{margin-top:18px}
+}
+@media (max-width:980px){.dm .n6 .dm-c{grid-column:span 2}}
+@media (max-width:640px){.dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-c,.dm .n2 .dm-c,.dm .n6 .dm-c{grid-column:auto}}
+
+
+.i31-sec .i31-sub{font-size:20px;font-weight:500;line-height:1.3;color:var(--ink);margin:34px 0 16px}
+.i31-sec .i31-cases{margin-top:0}
+
+.i31-cases .lcard{padding:26px 28px;min-height:150px;gap:10px}
+.i31-cases .lcard h3{font-size:24px;font-weight:500;line-height:1.25}
+.i31-cases .lcard p{font-size:19px;line-height:1.5}
+
+html body .i31-more .lcard{background:var(--red);border-color:var(--red);color:#fff;justify-content:center}
+html body.is-inner .i31-more a.lcard,html body.is-inner .i31-more a.lcard h3,html body.is-inner .i31-more a.lcard p{color:#fff}
+html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
+.i31-more .lcard p{font-weight:500}
+@media (min-width:981px){
+  .i31-cases > li.i31-more.s3{grid-column:span 3}
+  .i31-cases > li.i31-more.s3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}
+}
+.i31-sec .mosaic{margin-top:48px}
+
+.i31-fl-wrap{margin-top:44px}
+.i31-fl-t{font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:12px}
+.i31-fl{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;padding:0}
+.i31-fl li{margin:0 -1px -1px 0}
+.i31-fl a{display:flex;align-items:center;gap:14px;height:100%;padding:10px 14px;border:1px solid var(--line);background:#fff;color:#231F20;transition:background-color .2s}
+.i31-fl a:hover{background:#F5F5F5}
+.i31-fl svg.tile{width:44px;height:44px;margin:0;flex:0 0 44px}
+.i31-fl svg.tile rect{stroke:#231F20}
+.i31-fl svg.tile text{fill:#231F20}
+.i31-fl svg.tile .s{fill:var(--red)}
+.i31-fl span{font-size:18px;font-weight:500;line-height:1.2}
+@media (min-width:981px){.i31-fl{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.i31-lit{margin-top:52px}
+.i31-lit .i31-sub{margin-top:0}
+.blk-i31band .i31-fl-wrap{margin-top:56px}
+
+
+.figures.figs-xl .fig-n b{font-size:clamp(60px,6.6vw,96px)}
+.figures.figs-xl .fig-n span{font-size:clamp(21px,1.65vw,26px);line-height:1.4;max-width:30ch;color:var(--ink)}
+@media (max-width:980px){.figures.figs-xl .fig-n span{font-size:22px}}
+
+@media (min-width:981px){.callout-red.cert-line{margin-left:-40px;padding-left:36px}}
+
+.iqf-req{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0}
+.iqf-req label{position:relative;display:block;width:calc(100% + 1px);margin:0}
+.iqf-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.iqf-req span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
+  font-size:17px;font-weight:500;color:#231F20;background:#fff;border:1px solid rgba(35,31,32,.18);transition:background .15s,color .15s,border-color .15s}
+.iqf-req label:hover span{border-color:#FF2222;color:#FF2222}
+.iqf-req input:checked + span{background:#FF2222;border-color:#FF2222;color:#fff}
+.iqf-req label:has(input:checked){z-index:1}
+.iqf-req input:focus-visible + span{outline:2px solid #FF2222;outline-offset:2px}
+@media (max-width:980px){.iqf-req{grid-template-columns:repeat(2,minmax(0,1fr))}.iqf-req label:nth-child(n+3){margin-top:-1px}}
+@media (max-width:480px){.iqf-req{grid-template-columns:minmax(0,1fr)}.iqf-req label + label{margin-top:-1px}}
+</style></head>
 <body class="is-inner">
 <a class="skip" href="#top">Skip to content</a>
 
@@ -1711,25 +1860,22 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <nav class="menu-panel" id="menu-panel" hidden aria-label="Menu">
       <ul class="menu-list">
         <li><details>
-          <summary>Solutions<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="solutions.html">All solutions</a></li><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li></ul>
+          <summary data-hub="solutions.html">Solutions<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li class="lvl1"><a href="solutions.html#pre-engineered">Pre-engineered solutions</a><ul class="sub"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li></ul></li><li class="lvl1"><a href="solution-tailor-made.html">Tailor-made engineering</a></li></ul>
         </details></li>
         <li><a href="catalogue.html">Valve range</a></li>
+        <li><a href="fluids.html">Fluids &amp; applications</a></li>
         <li><details>
-          <summary>Fluids &amp; applications<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="fluids.html">All fluids &amp; applications</a></li><li><a href="fluid-chlorine.html">Chlorine related</a></li><li><a href="fluid-fluorine.html">Fluorine related</a></li><li><a href="fluid-cn.html">Cyanide related</a></li><li><a href="fluid-other.html">Other critical applications</a></li></ul>
+          <summary data-hub="industries.html">Industries<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li><a href="industries.html#chemicals">Chemicals</a></li><li><a href="industries.html#agrochemicals">Agrochemicals</a></li><li><a href="industries.html#petrochemicals">Petrochemicals</a></li><li><a href="industry-nuclear.html">Nuclear</a></li></ul>
         </details></li>
         <li><details>
-          <summary>Industries<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="industries.html">All industries</a></li><li><a href="industry-chemicals.html">Chemicals</a></li><li><a href="industry-agrochemicals.html">Agrochemicals</a></li><li><a href="industry-petrochemicals.html">Petrochemicals</a></li><li><a href="industry-nuclear.html">Nuclear</a></li></ul>
+          <summary data-hub="resources.html">Resources<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li><a href="case-studies.html">Case studies</a></li><li><a href="quality-certification.html">Certifications &amp; approvals</a></li><li><a href="literature.html">Literature</a></li><li><a href="faq.html">FAQ</a></li></ul>
         </details></li>
         <li><details>
-          <summary>Resources<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="resources.html">All resources</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="quality-certification.html">Certifications &amp; approvals</a></li><li><a href="literature.html">Literature</a></li><li><a href="faq.html">FAQ</a></li></ul>
-        </details></li>
-        <li><details>
-          <summary>descote<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
-          <ul><li><a class="all" href="descote.html">All about descote</a></li><li><a href="company.html">Company</a></li><li><a href="globally.html">Globally</a></li><li><a href="after-sales.html">After sales</a></li><li><a href="join-us.html">Join us</a></li></ul>
+          <summary data-hub="descote.html">descote<svg class="cv" viewBox="0 0 9 9" aria-hidden="true"><path d="M1.6 3.2L4.5 6.1 7.4 3.2"/></svg></summary>
+          <ul><li><a href="company.html">Company</a></li><li><a href="globally.html">Globally</a></li><li><a href="after-sales.html">After sales</a></li><li><a href="join-us.html">Join us</a></li></ul>
         </details></li>
         <li><a href="inquiry.html">Inquiry</a></li>
       </ul>
@@ -1758,11 +1904,35 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-list"><h2 class="blk-title">Our sectors</h2><ul class="ptiles n4"><li><a class="ptile" href="industry-chemicals.html"><div class="ph"><img src="assets/ph2-chemicals.jpg" alt="Globe valves on a chemical plant pipe rack" loading="lazy" width="1400" height="1050"></div><div class="tx"><h3>Chemicals</h3><p>Chlorine, fluorine and cyanide chemistry, from PVC and isocyanates to refrigerants.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="industry-agrochemicals.html"><div class="ph"><img src="assets/agro-assembly-workshop.jpg" alt="Assembly of a large actuated descote valve in the Feyzin workshop" loading="lazy" width="2560" height="1440"></div><div class="tx"><h3>Agrochemicals</h3><p>Crop protection: herbicides, insecticides and fungicides.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="industry-petrochemicals.html"><div class="ph"><img src="assets/refinery-hd.jpg" alt="" loading="lazy" width="2400" height="1341"></div><div class="tx"><h3>Petrochemicals</h3><p>Refineries, above all HF alkylation units.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="industry-nuclear.html"><div class="ph"><img src="assets/ph2-nuclear-plant.jpg" alt="Cooling towers of a nuclear power plant under a blue sky" loading="lazy" width="1800" height="1202"></div><div class="tx"><h3>Nuclear</h3><p>Valves and ejectors across the fuel cycle, from conversion to reactors, reprocessing and research facilities.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li></ul></div>
+<div class="blk blk-list"><h2 class="blk-title">Our sectors</h2><ul class="ptiles n4"><li><a class="ptile" href="#chemicals"><div class="ph"><img src="assets/ph2-chemicals.jpg" alt="Globe valves on a chemical plant pipe rack" loading="lazy" width="1400" height="1050"></div><div class="tx"><h3>Chemicals</h3><p>Chlorine, fluorine and cyanide chemistry, from PVC and isocyanates to refrigerants.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="#agrochemicals"><div class="ph"><img src="assets/agro-assembly-workshop.jpg" alt="Assembly of a large actuated descote valve in the Feyzin workshop" loading="lazy" width="2560" height="1440"></div><div class="tx"><h3>Agrochemicals</h3><p>Crop protection: herbicides, insecticides and fungicides.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="#petrochemicals"><div class="ph"><img src="assets/refinery-hd.jpg" alt="" loading="lazy" width="2400" height="1341"></div><div class="tx"><h3>Petrochemicals</h3><p>Refineries, above all HF alkylation units.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li><li><a class="ptile" href="industry-nuclear.html"><div class="ph"><img src="assets/ph2-nuclear-plant.jpg" alt="Cooling towers of a nuclear power plant under a blue sky" loading="lazy" width="1800" height="1202"></div><div class="tx"><h3>Nuclear</h3><p>Valves and ejectors across the fuel cycle, from conversion to reactors, reprocessing and research facilities.</p><span class="go">Discover<span aria-hidden="true">&nbsp;→</span></span></div></a></li></ul></div>
       </div>
     </div>
   </section>
-  <section class="panel section ip soft final">
+  <section class="panel section ip soft">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-i31sec i31-sec" id="chemicals"><h2 class="blk-title">Chemicals</h2><h3 class="i31-sub">Industries we serve</h3><ul class="lgrid compact i31-cases"><li><div class="lcard"><h3>PVC</h3><p>Chlorine and hydrogen chloride lines, from vinyl chloride to PVC.</p></div></li><li><div class="lcard"><h3>Isocyanates</h3><p>Chlorine and phosgene service for the building blocks of polyurethanes.</p></div></li><li><div class="lcard"><h3>Other chlorine chemistry</h3><p>Chloromethanes, polysilicon, synthetic rubbers.</p></div></li><li><div class="lcard"><h3>Fluorochemicals</h3><p>Refrigerants, built on anhydrous hydrogen fluoride.</p></div></li><li><div class="lcard"><h3>Acrylics</h3><p>Methyl methacrylate (MMA) and acrylic glass, on the hydrogen cyanide route.</p></div></li><li class="i31-more s1"><a class="lcard" href="inquiry.html"><h3>Other and more</h3><p>Contact us for more<span aria-hidden="true">&nbsp;→</span></p></a></li></ul><div class="mosaic"><figure><img src="assets/film-assembly.jpg" alt="Technician assembling an actuated bellows sealed valve" loading="lazy"></figure><figure><img src="assets/ph2-tank-outlet.jpg" alt="Actuated valve on a tank bottom outlet" loading="lazy"></figure></div><div class="i31-fl-wrap"><h3 class="i31-fl-t">Fluids we handle in chemical plants</h3><ul class="i31-fl"><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><span>Chlorine</span></a></li><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><span>Fluorine</span></a></li><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">6 · 7</text><text class="s" x="36" y="44" font-size="30">CN</text><text class="l" x="36" y="62">Cyanide</text></svg><span>Cyanide</span></a></li><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><span>Other</span></a></li></ul></div><div class="i31-lit"><div class="blk blk-literature"><h3 class="i31-sub">Related literature</h3><ul class="docs"><li class="doc"><div class="doc-main"><h3>Chemical program: descote in the chemical industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>Bellows sealed globe valve, Model 2100B</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Bellows%20sealed%20globe%20valve%2C%20Model%202100B#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>Bellows sealed globe valve, Model 2500</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Bellows%20sealed%20globe%20valve%2C%20Model%202500#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-i31sec i31-sec" id="agrochemicals"><h2 class="blk-title">Agrochemicals</h2><h3 class="i31-sub">Industries we serve</h3><ul class="lgrid compact i31-cases"><li><div class="lcard"><h3>Herbicides</h3><p>Crop protection against weeds.</p></div></li><li><div class="lcard"><h3>Insecticides</h3><p>Crop protection against insects.</p></div></li><li><div class="lcard"><h3>Fungicides</h3><p>Crop protection against fungal diseases.</p></div></li><li class="i31-more s3"><a class="lcard" href="inquiry.html"><h3>Other and more</h3><p>Contact us for more<span aria-hidden="true">&nbsp;→</span></p></a></li></ul><div class="mosaic"><figure><img src="assets/film-finished-valves.jpg" alt="Finished globe valves ready for shipment" loading="lazy"></figure><figure><img src="assets/ph2-instrumentation.jpg" alt="Actuated small-bore instrumentation valve" loading="lazy"></figure></div><div class="i31-fl-wrap"><h3 class="i31-fl-t">Fluids we handle in agrochemical plants</h3><ul class="i31-fl"><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><span>Chlorine</span></a></li><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><span>Fluorine</span></a></li><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">6 · 7</text><text class="s" x="36" y="44" font-size="30">CN</text><text class="l" x="36" y="62">Cyanide</text></svg><span>Cyanide</span></a></li></ul></div><div class="i31-lit"><div class="blk blk-literature"><h3 class="i31-sub">Related literature</h3><ul class="docs"><li class="doc"><div class="doc-main"><h3>Chemical program: descote in the chemical industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip soft">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-i31sec i31-sec" id="petrochemicals"><h2 class="blk-title">Petrochemicals</h2><h3 class="i31-sub">Industries we serve</h3><ul class="lgrid compact i31-cases"><li><div class="lcard"><h3>HF alkylation units</h3><p>Isolation and on-off valves for HF service.</p></div></li><li><div class="lcard"><h3>Refineries</h3><p>Other severe refinery services.</p></div></li><li class="i31-more s1"><a class="lcard" href="inquiry.html"><h3>Other and more</h3><p>Contact us for more<span aria-hidden="true">&nbsp;→</span></p></a></li></ul><div class="mosaic"><figure><img src="assets/film-welding.jpg" alt="Welder at work on a valve body" loading="lazy"></figure><figure><img src="assets/ph2-storage.jpg" alt="Storage tanks and their valve platforms" loading="lazy"></figure></div><div class="i31-fl-wrap"><h3 class="i31-fl-t">Fluids we handle in refineries and petrochemical plants</h3><ul class="i31-fl"><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><span>Fluorine</span></a></li><li><a href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><span>Other</span></a></li></ul></div><div class="i31-lit"><div class="blk blk-literature"><h3 class="i31-sub">Related literature</h3><ul class="docs"><li class="doc"><div class="doc-main"><h3>HF alkylation: process valves</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=HF%20alkylation%3A%20process%20valves#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>HF alkylation: small-size valves</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=HF%20alkylation%3A%20small-size%20valves#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip final">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
@@ -1846,6 +2016,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     if(open){ /* page courante signalée, sa rubrique ouverte */
       var here=location.pathname.split('/').pop()||'index.html';
       panel.querySelectorAll('.menu-list a[href="'+here+'"]').forEach(function(a){a.setAttribute('aria-current','page');var d=a.closest('details');if(d)d.open=true;});
+      panel.querySelectorAll('summary[data-hub="'+here+'"]').forEach(function(sm){sm.setAttribute('aria-current','page');sm.parentNode.open=true;});
     }
     if(window.innerWidth<=980){document.body.style.overflow=open?'hidden':'';}
   }
@@ -1859,12 +2030,23 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
         if(d.open) panel.querySelectorAll('details').forEach(function(o){ if(o!==d) o.open=false; });
       });
     });
+    // 15/12/2026 (visio, Nye [1:29:30]) : à la souris, les sous-menus apparaissent au passage, sans cliquer, en restant sur la page
+    var sides=window.matchMedia('(hover:hover) and (min-width:981px) and (min-height:560px)'), wait=0;
+    panel.querySelectorAll('.menu-list > li').forEach(function(li){
+      var d=li.querySelector('details');
+      li.addEventListener('mouseenter',function(){
+        if(!sides.matches) return; clearTimeout(wait);
+        wait=setTimeout(function(){ if(d) d.open=true; else panel.querySelectorAll('details[open]').forEach(function(o){ o.open=false; }); },70);
+      });
+      if(d) d.querySelector('summary').addEventListener('focus',function(){ if(sides.matches) d.open=true; });   // clavier
+    });
     panel.querySelectorAll('details > summary').forEach(function(sm){
-      sm.addEventListener('click',function(){
-        var hub=sm.parentNode.querySelector('a.all'); if(!hub) return;
-        var here=location.pathname.split('/').pop()||'index.html', to=hub.getAttribute('href');
-        if(to===here) return;
-        try{ sessionStorage.setItem('descote-menu-hub',to); }catch(e){}
+      sm.addEventListener('click',function(e){
+        var to=sm.getAttribute('data-hub'); if(!to) return;
+        var here=location.pathname.split('/').pop()||'index.html';
+        if(to===here){ if(sides.matches){ e.preventDefault(); setMenu(false); } return; }
+        if(sides.matches) e.preventDefault();   // à la souris, la liste est déjà visible : on ouvre juste la page
+        else try{ sessionStorage.setItem('descote-menu-hub',to); }catch(x){}
         location.href=to;
       });
     });
