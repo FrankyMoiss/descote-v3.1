@@ -1747,7 +1747,8 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 .dm-p svg{display:block;height:44px;width:auto;overflow:visible;fill:none;stroke:#231F20;stroke-width:1.5;stroke-linejoin:round;color:#231F20;--pic-bg:#fff}
 .dm-p svg.pk-ball,.dm-p svg.pk-plug,.dm-p svg.pk-gate{height:38px}
 .dm-p.multi svg{height:32px}
-.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
+.dm-p svg.pk-check{height:34px}.dm-p.multi svg.pk-check{height:25px}
+.dm-p svg.pk-v31-tank-top,.dm-p svg.pk-v31-tank-bottom{height:50px}.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
 .dm-t{min-width:0}
 .cf-front > .dm-t.seul b{font-size:calc(19.5px)}
 .dm-t b{display:block;font-weight:500;font-size:calc(18px);line-height:1.25;color:#231F20}
@@ -1768,6 +1769,12 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 .dm .n6 .cf-back p{font-size:calc(14.5px * var(--cf-k,1));line-height:1.32}
 #manufacturing-range .ptf-solo{margin-top:34px}
 
+.dm-line{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.dm-line > .dm-band{grid-column:span var(--k)}
+.dm-line .dm-row{grid-template-columns:repeat(var(--k),minmax(0,1fr))}
+.dm .dm-line .dm-c{grid-column:span 2}
+@media (min-width:981px) and (max-width:1200px){.dm-fam .cf-front{gap:14px;padding:6px 14px}.dm-fam .dm-t b{font-size:calc(17px);line-height:1.2}.dm-fam .cf-back{gap:12px;padding:3px 12px}}
+
 @media (min-width:981px){html:not([data-mode="nuit"]) .dm-l{background:#fff content-box;padding:0 0 0 1px}}
 
 @media (hover:none),(max-width:980px){
@@ -1780,12 +1787,14 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
   .dm .n6 .cf-front{flex-direction:row;justify-content:flex-start;text-align:left;gap:12px;padding:14px 14px 4px;min-height:56px}
   .dm .n6 .cf-back{padding:2px 14px 14px}
   .dm .n6 .cf-back h4,.dm .dm-t i{display:none}
+  .dm-fam .dm-t i{display:block}   
   .dm .n6 .cf-back p{font-size:calc(15px)}
   .dm-l{height:38px;padding-top:6px;font-size:calc(16.5px)}
   .dm .n6{margin-top:18px}
 }
 @media (max-width:980px){.dm .n6 .dm-c{grid-column:span 2}}
 @media (max-width:640px){.dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-c,.dm .n2 .dm-c,.dm .n6 .dm-c{grid-column:auto}}
+@media (max-width:640px){.dm-line{display:block}.dm-line .dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-line .dm-c{grid-column:auto}}
 
 
 .i31-sec .i31-sub{font-size:20px;font-weight:500;line-height:1.3;color:var(--ink);margin:34px 0 16px}
@@ -1912,7 +1921,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-cases few"><div class="gm-row"><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/pr-cat-2200-2300.jpg" alt="Storage tank valves" loading="lazy" width="198" height="332"></div><p class="gm-name">Storage tank valves</p></div><div class="gm-back"><img class="gm-mini" src="assets/pr-cat-2200-2300.jpg" alt="" loading="lazy" width="198" height="332"><p class="gm-bname">Storage tank valves</p><p class="gm-text">The Dual Tek system combines a bellows sealed angle isolation valve with an internal safety check valve, at the top or bottom of large tanks. Standard range 1" to 8", Class 150 to 600, remotely operated.</p><ul class="gm-v"><li class="on" data-img="assets/pr-cat-2200-2300.jpg"><span>Tank top, bellows protected from the flow</span><b>2200</b></li><li data-img="assets/pr-cat-2200-2300.jpg"><span>Tank bottom, liquid outlet</span><b>2300</b></li></ul></div></div></div></div></div><p class="links fam-range"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p><div class="ptf-pair ptf-solo"><a class="ptf ptf-tm" href="solution-tailor-made.html"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3>Tailor-made engineering</h3><p>When no standard solution fits: a new valve developed with you, from calculations to qualification, entirely in-house.</p><p class="ptf-go">See how we engineer it<span aria-hidden="true">&nbsp;→</span></p></div></div></a></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-cases few"><div class="gm-row"><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/pr-cat-2200-2300.jpg" alt="Storage tank valves" loading="lazy" width="198" height="332"></div><p class="gm-name">Storage tank valves</p></div><div class="gm-back"><img class="gm-mini" src="assets/pr-cat-2200-2300.jpg" alt="" loading="lazy" width="198" height="332"><p class="gm-bname">Storage tank valves</p><p class="gm-text">The Dual Tek system combines a bellows sealed angle isolation valve with an internal safety check valve, at the top or bottom of large tanks. Standard range 1" to 8", Class 150 to 600, remotely operated.</p><ul class="gm-v"><li class="on" data-img="assets/pr-cat-2200-2300.jpg"><span>Tank top, bellows protected from the flow</span><b>2200</b></li><li data-img="assets/pr-cat-2200-2300.jpg"><span>Tank bottom, liquid outlet</span><b>2300</b></li></ul></div></div></div></div></div><p class="links fam-range"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1920,7 +1929,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-lrqa.png" alt="ISO 9001" loading="lazy"></div><div class="cf-back"><h3>ISO 9001</h3><p>Quality management system approved since 1989.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-sil3.png" alt="SIL 3 capable" loading="lazy"></div><div class="cf-back"><h3>SIL 3 capable</h3><p>Models 2200 and 2300 are SIL 3 capable according to IEC 61508:2010, certified by exida as components.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-fugitive.png" alt="EN ISO 15848-1" loading="lazy"></div><div class="cf-back"><h3>EN ISO 15848-1</h3><p>Models 2200 and 2300 type-tested to EN ISO 15848-1 (fugitive emissions, class AH-CO3) and VDI 2440 (TA-Luft).</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-v31-damier" id="manufacturing-range"><h2 class="blk-title">Manufacturing range</h2><div class="dm dm-fam"><div class="dm-line"><div class="dm-band n1" style="--k:2"><h3 class="dm-l">Rating</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 40" class="pk-rating" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="5"/><path d="M8 27A13 13 0 1 1 32 27"/><path d="M20 10V13M11.5 13.5L13.5 15.5M28.5 13.5L26.5 15.5M8.5 21H11M31.5 21H29" stroke-width="1.2"/><path d="M20 25L24 15"/><circle cx="20" cy="25" r="2.2"/></svg></span><span class="dm-t"><b>Class 150 to 600</b></span></div><div class="cf-back"><div><p>Standard range of the Dual Tek system.</p></div></div></div></article></div></div><div class="dm-band n1" style="--k:2"><h3 class="dm-l">Valve function</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 38" class="pk-onoff" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/></svg></span><span class="dm-t"><b>Remotely operated</b></span></div><div class="cf-back"><div><p>Models 2200 and 2300.</p></div></div></div></article></div></div><div class="dm-band n1" style="--k:2"><h3 class="dm-l">Dimensions</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 40" class="pk-dimensions" aria-hidden="true"><path d="M7 1H35A4 4 0 0 1 39 5V35A4 4 0 0 1 35 39H32M23 39H11A4 4 0 0 1 7 35V22M7 13V5A4 4 0 0 1 11 1"/><path d="M3 22H11L7 16ZM23 35V43L29 39Z" fill="currentColor" stroke="none"/></svg></span><span class="dm-t"><b>1&quot; to 8&quot;</b></span></div><div class="cf-back"><div><p>Standard range, for large-capacity tanks storing dangerous liquefied gases.</p></div></div></div></article></div></div></div><div class="dm-band n2"><h3 class="dm-l">Valve technology</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 40" class="pk-angle" aria-hidden="true"><path d="M1 1H30L16 24ZM39 9V39L16 24Z"/></svg></span><span class="dm-t"><b>Bellows sealed angle isolation valve</b><i>Dual Tek system</i></span></div><div class="cf-back"><div><p>Combined with an internal safety check valve in the Dual Tek system.</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 43 27" class="pk-check" aria-hidden="true"><circle cx="3" cy="3" r="2.4" fill="currentColor"/><path d="M3 3V25.5M3 3L36 23.5M41 3V25.5"/><path d="M41 25.5L32.5 25.3L36.2 19.6Z" fill="currentColor"/></svg></span><span class="dm-t"><b>Internal safety check valve</b><i>Dual Tek system</i></span></div><div class="cf-back"><div><p>Combined with a bellows sealed angle isolation valve in the Dual Tek system.</p></div></div></div></article></div></div><div class="dm-band n2"><h3 class="dm-l">Installation</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 56 44" class="pk-v31-tank-top" aria-hidden="true"><rect x="1" y="23" width="54" height="20" rx="10"/><path d="M18 23H38L28 11ZM45 1V21L28 11Z"/></svg></span><span class="dm-t"><b>Tank top</b><i>Model 2200</i></span></div><div class="cf-back"><div><p>Model 2200, bellows protected from the flow.</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 56 44" class="pk-v31-tank-bottom" aria-hidden="true"><rect x="1" y="1" width="54" height="20" rx="10"/><path d="M18 21H38L28 33ZM45 43V23L28 33Z"/></svg></span><span class="dm-t"><b>Tank bottom</b><i>Model 2300</i></span></div><div class="cf-back"><div><p>Model 2300, liquid outlet.</p></div></div></div></article></div></div></div><div class="ptf-pair ptf-solo"><a class="ptf ptf-tm" href="solution-tailor-made.html"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3>Tailor-made engineering</h3><p>When no standard solution fits: a new valve developed with you, from calculations to qualification, entirely in-house.</p><p class="ptf-go">See how we engineer it<span aria-hidden="true">&nbsp;→</span></p></div></div></a></div></div>
       </div>
     </div>
   </section>
@@ -1928,7 +1937,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Chemical program: descote in the chemical industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>Nuclear program: descote in the nuclear industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Nuclear%20program%3A%20descote%20in%20the%20nuclear%20industry#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-lrqa.png" alt="ISO 9001" loading="lazy"></div><div class="cf-back"><h3>ISO 9001</h3><p>Quality management system approved since 1989.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-sil3.png" alt="SIL 3 capable" loading="lazy"></div><div class="cf-back"><h3>SIL 3 capable</h3><p>Models 2200 and 2300 are SIL 3 capable according to IEC 61508:2010, certified by exida as components.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-fugitive.png" alt="EN ISO 15848-1" loading="lazy"></div><div class="cf-back"><h3>EN ISO 15848-1</h3><p>Models 2200 and 2300 type-tested to EN ISO 15848-1 (fugitive emissions, class AH-CO3) and VDI 2440 (TA-Luft).</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1940,7 +1949,15 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
       </div>
     </div>
   </section>
-  <section class="panel section ip soft final">
+  <section class="panel section ip soft">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Chemical program: descote in the chemical industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>Nuclear program: descote in the nuclear industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Nuclear%20program%3A%20descote%20in%20the%20nuclear%20industry#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip final">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">

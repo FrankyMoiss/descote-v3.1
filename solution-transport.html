@@ -1747,7 +1747,8 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 .dm-p svg{display:block;height:44px;width:auto;overflow:visible;fill:none;stroke:#231F20;stroke-width:1.5;stroke-linejoin:round;color:#231F20;--pic-bg:#fff}
 .dm-p svg.pk-ball,.dm-p svg.pk-plug,.dm-p svg.pk-gate{height:38px}
 .dm-p.multi svg{height:32px}
-.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
+.dm-p svg.pk-check{height:34px}.dm-p.multi svg.pk-check{height:25px}
+.dm-p svg.pk-v31-tank-top,.dm-p svg.pk-v31-tank-bottom{height:50px}.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
 .dm-t{min-width:0}
 .cf-front > .dm-t.seul b{font-size:calc(19.5px)}
 .dm-t b{display:block;font-weight:500;font-size:calc(18px);line-height:1.25;color:#231F20}
@@ -1768,6 +1769,12 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 .dm .n6 .cf-back p{font-size:calc(14.5px * var(--cf-k,1));line-height:1.32}
 #manufacturing-range .ptf-solo{margin-top:34px}
 
+.dm-line{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.dm-line > .dm-band{grid-column:span var(--k)}
+.dm-line .dm-row{grid-template-columns:repeat(var(--k),minmax(0,1fr))}
+.dm .dm-line .dm-c{grid-column:span 2}
+@media (min-width:981px) and (max-width:1200px){.dm-fam .cf-front{gap:14px;padding:6px 14px}.dm-fam .dm-t b{font-size:calc(17px);line-height:1.2}.dm-fam .cf-back{gap:12px;padding:3px 12px}}
+
 @media (min-width:981px){html:not([data-mode="nuit"]) .dm-l{background:#fff content-box;padding:0 0 0 1px}}
 
 @media (hover:none),(max-width:980px){
@@ -1780,12 +1787,14 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
   .dm .n6 .cf-front{flex-direction:row;justify-content:flex-start;text-align:left;gap:12px;padding:14px 14px 4px;min-height:56px}
   .dm .n6 .cf-back{padding:2px 14px 14px}
   .dm .n6 .cf-back h4,.dm .dm-t i{display:none}
+  .dm-fam .dm-t i{display:block}   
   .dm .n6 .cf-back p{font-size:calc(15px)}
   .dm-l{height:38px;padding-top:6px;font-size:calc(16.5px)}
   .dm .n6{margin-top:18px}
 }
 @media (max-width:980px){.dm .n6 .dm-c{grid-column:span 2}}
 @media (max-width:640px){.dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-c,.dm .n2 .dm-c,.dm .n6 .dm-c{grid-column:auto}}
+@media (max-width:640px){.dm-line{display:block}.dm-line .dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-line .dm-c{grid-column:auto}}
 
 
 .i31-sec .i31-sub{font-size:20px;font-weight:500;line-height:1.3;color:var(--ink);margin:34px 0 16px}
@@ -1912,11 +1921,19 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-cases few cover"><div class="gm-row"><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/pe-transport-wide.jpg" alt="Valves inside the protective housing of a rail tank car" loading="lazy" width="1600" height="900"></div><p class="gm-name">Road &amp; rail transport valves</p></div><div class="gm-back"><img class="gm-mini" src="assets/pe-transport-wide.jpg" alt="" loading="lazy" width="1600" height="900"><p class="gm-bname">Road &amp; rail transport valves</p><p class="gm-text">Bellows sealed angle valves for tank cars and road tankers, manual or actuated, with an optional internal safety check valve.</p><ul class="gm-v"><li><span>Manual valve</span><b>921</b></li><li><span>Manual valve + internal check valve</span><b>922/926</b></li><li><span>Pneumatic valve + internal check valve</span><b>925/926</b></li></ul></div></div></div><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/iso-container.jpg" alt="ISO tank container for liquefied hazardous gases" loading="lazy" width="640" height="372"></div><p class="gm-name">Valves for ISO containers</p></div><div class="gm-back"><img class="gm-mini" src="assets/iso-container.jpg" alt="" loading="lazy" width="640" height="372"><p class="gm-bname">Valves for ISO containers</p><p class="gm-text">Valves with our Dual Tek technology, also used on storage tanks, for road and rail transport of liquefied hazardous gases such as anhydrous HF and chlorine.</p></div></div></div><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/model-1000-vanne-entiere.jpg" alt="descote Model 1000 UF6 cylinder valve, held in gloved hands" loading="lazy" width="1600" height="1200"></div><p class="gm-name">UF6 valve – Model 1000</p></div><div class="gm-back"><img class="gm-mini" src="assets/model-1000-vanne-entiere.jpg" alt="" loading="lazy" width="1600" height="1200"><p class="gm-bname">UF6 valve – Model 1000</p><p class="gm-text">1-inch valve for UF6 cylinders.</p><p class="gm-go"><a href="solution-model-1000.html">Explore the range<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div><p class="links fam-range"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p><div class="ptf-pair ptf-solo"><a class="ptf ptf-tm" href="solution-tailor-made.html"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3>Tailor-made engineering</h3><p>When no standard solution fits: a new valve developed with you, from calculations to qualification, entirely in-house.</p><p class="ptf-go">See how we engineer it<span aria-hidden="true">&nbsp;→</span></p></div></div></a></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-cases few cover"><div class="gm-row"><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/pe-transport-wide.jpg" alt="Valves inside the protective housing of a rail tank car" loading="lazy" width="1600" height="900"></div><p class="gm-name">Road &amp; rail transport valves</p></div><div class="gm-back"><img class="gm-mini" src="assets/pe-transport-wide.jpg" alt="" loading="lazy" width="1600" height="900"><p class="gm-bname">Road &amp; rail transport valves</p><p class="gm-text">Bellows sealed angle valves for tank cars and road tankers, manual or actuated, with an optional internal safety check valve.</p><ul class="gm-v"><li><span>Manual valve</span><b>921</b></li><li><span>Manual valve + internal check valve</span><b>922/926</b></li><li><span>Pneumatic valve + internal check valve</span><b>925/926</b></li></ul></div></div></div><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/iso-container.jpg" alt="ISO tank container for liquefied hazardous gases" loading="lazy" width="640" height="372"></div><p class="gm-name">Valves for ISO containers</p></div><div class="gm-back"><img class="gm-mini" src="assets/iso-container.jpg" alt="" loading="lazy" width="640" height="372"><p class="gm-bname">Valves for ISO containers</p><p class="gm-text">Valves with our Dual Tek technology, also used on storage tanks, for road and rail transport of liquefied hazardous gases such as anhydrous HF and chlorine.</p></div></div></div><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/model-1000-vanne-entiere.jpg" alt="descote Model 1000 UF6 cylinder valve, held in gloved hands" loading="lazy" width="1600" height="1200"></div><p class="gm-name">UF6 valve – Model 1000</p></div><div class="gm-back"><img class="gm-mini" src="assets/model-1000-vanne-entiere.jpg" alt="" loading="lazy" width="1600" height="1200"><p class="gm-bname">UF6 valve – Model 1000</p><p class="gm-text">1-inch valve for UF6 cylinders.</p><p class="gm-go"><a href="solution-model-1000.html">Explore the range<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div><p class="links fam-range"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
   <section class="panel section ip">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-v31-damier" id="manufacturing-range"><h2 class="blk-title">Manufacturing range</h2><div class="dm dm-fam"><div class="dm-band n2"><h3 class="dm-l">Valve function</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 26" class="pk-gate" aria-hidden="true"><path d="M1 1L39 25V1L1 25Z"/></svg></span><span class="dm-t"><b>Manual</b><i>Tank cars and trailers</i></span></div><div class="cf-back"><div><p>Models 921 and 922/926.</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 38" class="pk-onoff" aria-hidden="true"><path d="M1 13L39 37V13L1 37ZM20 25V13"/><rect x="12.5" y="1" width="15" height="12"/></svg></span><span class="dm-t"><b>Pneumatic</b><i>Tank cars and trailers</i></span></div><div class="cf-back"><div><p>Model 925/926.</p></div></div></div></article></div></div><div class="dm-band n3"><h3 class="dm-l">Dimensions</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-t seul"><b>1&quot; valve</b><i>UF6 cylinders</i></span></div><div class="cf-back"><div><p>For 30B, 48X, 48Y and 48G cylinders. Defined by ANSI N14.1 and ISO 7195 standards.</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-t seul"><b>1&quot; plug</b><i>UF6 cylinders</i></span></div><div class="cf-back"><div><p>For 30B, 48X, 48Y and 48G cylinders.</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-t seul"><b>¾&quot; valve</b><i>Sampling bottles</i></span></div><div class="cf-back"><div><p>For sampling bottles, in the nuclear industry.</p></div></div></div></article></div></div><div class="dm-band n3"><h3 class="dm-l">Valve technology</h3><div class="dm-row"><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 40 40" class="pk-angle" aria-hidden="true"><path d="M1 1H30L16 24ZM39 9V39L16 24Z"/></svg></span><span class="dm-t"><b>Bellows sealed angle valve</b><i>Tank cars and trailers</i></span></div><div class="cf-back"><div><p>Manual or actuated. All models are approved by the Association of American Railroads (AAR).</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p"><svg viewBox="0 0 43 27" class="pk-check" aria-hidden="true"><circle cx="3" cy="3" r="2.4" fill="currentColor"/><path d="M3 3V25.5M3 3L36 23.5M41 3V25.5"/><path d="M41 25.5L32.5 25.3L36.2 19.6Z" fill="currentColor"/></svg></span><span class="dm-t"><b>Internal safety check valve</b><i>Optional</i></span></div><div class="cf-back"><div><p>Tank cars and trailers: models 922/926 and 925/926.</p></div></div></div></article><article class="cflip dm-c" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="dm-p multi"><svg viewBox="0 0 40 40" class="pk-angle" aria-hidden="true"><path d="M1 1H30L16 24ZM39 9V39L16 24Z"/></svg><svg viewBox="0 0 43 27" class="pk-check" aria-hidden="true"><circle cx="3" cy="3" r="2.4" fill="currentColor"/><path d="M3 3V25.5M3 3L36 23.5M41 3V25.5"/><path d="M41 25.5L32.5 25.3L36.2 19.6Z" fill="currentColor"/></svg></span><span class="dm-t"><b>Dual Tek</b><i>ISO containers</i></span></div><div class="cf-back"><div><p>ISO 10297 certified, in compliance with RID/ADR regulations.</p></div></div></div></article></div></div></div><div class="ptf-pair ptf-solo"><a class="ptf ptf-tm" href="solution-tailor-made.html"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3>Tailor-made engineering</h3><p>When no standard solution fits: a new valve developed with you, from calculations to qualification, entirely in-house.</p><p class="ptf-go">See how we engineer it<span aria-hidden="true">&nbsp;→</span></p></div></div></a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip soft">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
@@ -1924,7 +1941,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
       </div>
     </div>
   </section>
-  <section class="panel section ip soft">
+  <section class="panel section ip">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
@@ -1932,19 +1949,11 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
       </div>
     </div>
   </section>
-  <section class="panel section ip">
-    <div class="wrap">
-      <div class="grid-lines" aria-hidden="true"></div>
-      <div class="inner">
-<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-lrqa.png" alt="ISO 9001" loading="lazy"></div><div class="cf-back"><h3>ISO 9001</h3><p>Quality management system approved since 1989.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-aar.png" alt="AAR" loading="lazy"></div><div class="cf-back"><h3>AAR</h3><p>Models 921 and 922 (manual) and 925 (pneumatic operated valve) are approved by the Association of American Railroads (AAR); our Feyzin plant is audited to AAR M-1003 quality requirements.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-chlorine-institute.png" alt="Chlorine Institute Pamphlet 6" loading="lazy"></div><div class="cf-back"><h3>Chlorine Institute Pamphlet&nbsp;6</h3><p>Our full range of valves for chlorine service, liquid or gas, conforms to Chlorine Institute Pamphlet 6. descote has been a member of the Chlorine Institute since 1985.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-transport-canada.png" alt="Transport Canada" loading="lazy"></div><div class="cf-back"><h3>Transport Canada</h3><p>922/926 and 925/926 compliant with standard TP14877.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-iso.png" alt="ISO 10297 and RID/ADR" loading="lazy"></div><div class="cf-back"><h3>ISO 10297 and RID/ADR</h3><p>ISO container valves certified to ISO 10297 and compliant with the RID (rail) and ADR (road) dangerous goods regulations.</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true">&nbsp;→</span></a></p></div>
-      </div>
-    </div>
-  </section>
   <section class="panel section ip soft">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Chemical program: descote in the chemical industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>Nuclear program: descote in the nuclear industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Nuclear%20program%3A%20descote%20in%20the%20nuclear%20industry#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-lrqa.png" alt="ISO 9001" loading="lazy"></div><div class="cf-back"><h3>ISO 9001</h3><p>Quality management system approved since 1989.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-aar.png" alt="AAR" loading="lazy"></div><div class="cf-back"><h3>AAR</h3><p>Models 921 and 922 (manual) and 925 (pneumatic operated valve) are approved by the Association of American Railroads (AAR); our Feyzin plant is audited to AAR M-1003 quality requirements.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-chlorine-institute.png" alt="Chlorine Institute Pamphlet 6" loading="lazy"></div><div class="cf-back"><h3>Chlorine Institute Pamphlet&nbsp;6</h3><p>Our full range of valves for chlorine service, liquid or gas, conforms to Chlorine Institute Pamphlet 6. descote has been a member of the Chlorine Institute since 1985.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-transport-canada.png" alt="Transport Canada" loading="lazy"></div><div class="cf-back"><h3>Transport Canada</h3><p>922/926 and 925/926 compliant with standard TP14877.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-iso.png" alt="ISO 10297 and RID/ADR" loading="lazy"></div><div class="cf-back"><h3>ISO 10297 and RID/ADR</h3><p>ISO container valves certified to ISO 10297 and compliant with the RID (rail) and ADR (road) dangerous goods regulations.</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1956,7 +1965,15 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
       </div>
     </div>
   </section>
-  <section class="panel section ip soft final">
+  <section class="panel section ip soft">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Chemical program: descote in the chemical industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Chemical%20program%3A%20descote%20in%20the%20chemical%20industry#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>Nuclear program: descote in the nuclear industry</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Nuclear%20program%3A%20descote%20in%20the%20nuclear%20industry#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip final">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
