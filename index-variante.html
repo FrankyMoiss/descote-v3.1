@@ -1887,7 +1887,12 @@ body.is-home #solutions-tiles .eyebrow a:hover{text-decoration:underline}
 .fflip-foot{justify-content:center;text-align:center}
 @media (hover:none){.fflip-foot{display:none}}
 
+html[data-mode="nuit"] body.is-home .panel .btn.light{background:#fff;border-color:#fff;color:var(--red-deep)}
+html[data-mode="nuit"] body.is-home .panel .btn.light:hover{background:#231F20;border-color:#231F20;color:#fff}
+html[data-mode="nuit"] body .sent{background:#fff;color:#231F20}
 
+
+.nb{white-space:nowrap}
 .v31-anc{position:absolute;top:0;left:0;width:0;height:0}
 #explore{position:relative}
 
@@ -1931,7 +1936,7 @@ body.is-home #solutions-tiles .eyebrow a:hover{text-decoration:underline}
 .dm-p svg.pk-ball,.dm-p svg.pk-plug,.dm-p svg.pk-gate{height:38px}
 .dm-p.multi svg{height:32px}
 .dm-p svg.pk-check{height:34px}.dm-p.multi svg.pk-check{height:25px}
-.dm-p svg.pk-v31-tank-top,.dm-p svg.pk-v31-tank-bottom{height:50px}.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
+.dm-p svg.pk-v31-tank-top,.dm-p svg.pk-v31-tank-bottom{height:50px}
 .dm-t{min-width:0}
 .cf-front > .dm-t.seul b{font-size:calc(19.5px)}
 .dm-t b{display:block;font-weight:500;font-size:calc(18px);line-height:1.25;color:#231F20}
@@ -1961,7 +1966,10 @@ body.is-home #solutions-tiles .eyebrow a:hover{text-decoration:underline}
 @media (min-width:981px){html:not([data-mode="nuit"]) .dm-l{background:#fff content-box;padding:0 0 0 1px}}
 
 @media (hover:none),(max-width:980px){
-  .dm .dm-c,.dm .n6 .dm-c{height:auto;perspective:none;margin:0 -1px -1px 0}
+  .dm .dm-c,.dm .n6 .dm-c{height:auto;perspective:none;margin:0 -1px -1px 0;display:flex}
+  .dm .dm-c .cf-in{flex:1;min-width:0;height:auto}
+  .dm-line > .dm-band{display:flex;flex-direction:column}
+  .dm-line .dm-row{flex:1}
   .dm .dm-c .cf-in,.dm .dm-c:hover .cf-in,.dm .dm-c:focus .cf-in,.dm .dm-c:focus-within .cf-in{transform:none;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(35,31,32,.09)}
   .dm .cf-front,.dm .cf-back{position:relative;inset:auto;transform:none;-webkit-backface-visibility:visible;backface-visibility:visible;border:0;background:none}
   .dm .cf-front{flex:none;min-height:60px;padding:12px 16px 4px;gap:14px}
@@ -1995,6 +2003,13 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
   .i31-cases > li.i31-more.s3{grid-column:span 3}
   .i31-cases > li.i31-more.s3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}
 }
+@media (max-width:980px){
+  .i31-cases{container-type:inline-size}
+  @container (min-width:400px) and (max-width:627px){.i31-more.k2-2{grid-column:span 2}.i31-more.k2-2 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}}
+  @container (min-width:628px) and (max-width:841px){.i31-more.k3-2{grid-column:span 2}.i31-more.k3-2 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}.i31-more.k3-3{grid-column:span 3}.i31-more.k3-3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}}
+  @container (min-width:842px){.i31-more.k4-2{grid-column:span 2}.i31-more.k4-2 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}.i31-more.k4-3{grid-column:span 3}.i31-more.k4-3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}.i31-more.k4-4{grid-column:span 4}.i31-more.k4-4 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}}
+  @container (min-width:400px){.i31-cases .lcard{padding-left:20px;padding-right:20px}.i31-cases .lcard h3{font-size:21px}}
+}
 .i31-sec .mosaic{margin-top:48px}
 
 .i31-fl-wrap{margin-top:44px}
@@ -2020,10 +2035,34 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 
 @media (min-width:981px){.callout-red.cert-line{margin-left:-40px;padding-left:36px}}
 
+
+.stats.stats-grid{margin-bottom:44px}
+@media (min-width:981px){
+  .stats.stats-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+  .stats.stats-grid .stat:nth-child(1){grid-column:1}
+  .stats.stats-grid .stat:nth-child(2){grid-column:2}
+  .stats.stats-grid .stat:nth-child(3){grid-column:3 / span 4}
+  .net ul{column-gap:40px}
+}
+@media (min-width:981px) and (max-width:1299px){.stats.stats-grid .stat span{letter-spacing:.05em}}   
+
+.legend i.office{border-radius:50%;background:#231F20;width:11px;height:11px;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line)}
+.worldmap .m.sg{stroke-width:.5}
+.map-wrap[data-filter="main"] .m.office{fill:#DCDCDC}
+
+html[data-mode="nuit"] .legend i.on{box-shadow:0 0 0 1px #DCDCDC}
+html[data-mode="nuit"] .legend i.office{box-shadow:0 0 0 2px #DCDCDC}
+
+@media (max-width:767px){.join-prose p{text-align:left;hyphens:manual;-webkit-hyphens:manual}}
+
+@media (max-width:980px){.co-duo .fig img{height:clamp(220px,60vw,480px);object-position:50% 0}}
+
+@media (min-width:981px) and (max-width:1099px){.cert-quality .cflip.cq{height:352px}}
+
 .iqf-req{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0}
-.iqf-req label{position:relative;display:block;width:calc(100% + 1px);margin:0}
+.iqf-req label{position:relative;display:flex;width:calc(100% + 1px);margin:0}
 .iqf-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.iqf-req span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
+.iqf-req span{flex:1 1 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
   font-size:17px;font-weight:500;color:#231F20;background:#fff;border:1px solid rgba(35,31,32,.18);transition:background .15s,color .15s,border-color .15s}
 .iqf-req label:hover span{border-color:#FF2222;color:#FF2222}
 .iqf-req input:checked + span{background:#FF2222;border-color:#FF2222;color:#fff}
@@ -2031,6 +2070,27 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 .iqf-req input:focus-visible + span{outline:2px solid #FF2222;outline-offset:2px}
 @media (max-width:980px){.iqf-req{grid-template-columns:repeat(2,minmax(0,1fr))}.iqf-req label:nth-child(n+3){margin-top:-1px}}
 @media (max-width:480px){.iqf-req{grid-template-columns:minmax(0,1fr)}.iqf-req label + label{margin-top:-1px}}
+
+
+
+.fflip-more{flex:none;margin:0;padding-top:4px;text-align:center;font-size:clamp(22px,1.7vw,26px);font-weight:500;line-height:1.25;color:#231F20}
+@media (hover:hover){.fflip{height:440px} .fflip-foot{padding-top:20px}}
+@media (max-width:640px) and (hover:hover){.fflip{height:400px}}
+
+html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted:#231F20;--line:rgba(35,31,32,.09)}
+
+
+@media (min-width:981px){
+  
+  .filterbar.selbar .fsel{min-width:0}
+  .filterbar.selbar .fsel select{min-width:0;width:100%;text-overflow:ellipsis}
+  
+  .search-page form{max-width:none;width:50%}
+}
+@media (min-width:981px) and (max-width:1289px){
+  
+  .filterbar.selbar .fsel span{min-height:42px;min-height:2lh;display:flex;align-items:flex-end}
+}
 </style></head>
 <body class="is-home">
 <a class="skip" href="#top">Skip to content</a>
@@ -2137,7 +2197,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
         <div class="two">
           <div class="left reveal">
             <p class="eyebrow">Fit for challenge</p>
-            <h2 class="h2">We handle Hazardous Fluids for Critical, Severe, applications.</h2>
+            <h2 class="h2">We handle Hazardous Fluids for Critical, Severe applications.</h2>
           </div>
           <div class="right stack reveal">
             <p class="lead">Our mission is to tackle the most challenging fluids and process conditions, while driving Engineering towards optimized performance and sustainability.</p>
@@ -2146,7 +2206,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
           </div>
         </div>
         <div class="challenge-fluids reveal" id="industries-served" aria-label="Fluids &amp; applications">
-          <ul class="ind-tiles"><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><h3>Chlorine related</h3></a></li><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><h3>Fluorine related</h3></a></li><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">6 · 7</text><text class="s" x="36" y="44" font-size="30">CN</text><text class="l" x="36" y="62">Cyanide</text></svg><h3>Cyanide related</h3></a></li><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">1</text><text class="s" x="36" y="44" font-size="30">H</text><text class="l" x="36" y="62">Hydrogen</text></svg><h3>Hydrogen related</h3></a></li><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><h3>Other critical applications</h3></a></li><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">→</text><text class="l" x="36" y="62">All</text></svg><h3>All fluids &amp; applications</h3></a></li></ul>
+          <ul class="ind-tiles"><li><a class="ind-tile pic" href="fluids.html#chlorine"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><h3>Chlorine related</h3></a></li><li><a class="ind-tile pic" href="fluids.html#fluorine"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><h3>Fluorine related</h3></a></li><li><a class="ind-tile pic" href="fluids.html#cyanide"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">6 · 7</text><text class="s" x="36" y="44" font-size="30">CN</text><text class="l" x="36" y="62">Cyanide</text></svg><h3>Cyanide related</h3></a></li><li><a class="ind-tile pic" href="fluids.html#other"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">1</text><text class="s" x="36" y="44" font-size="30">H</text><text class="l" x="36" y="62">Hydrogen</text></svg><h3>Hydrogen related</h3></a></li><li><a class="ind-tile pic" href="fluids.html#other"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><h3>Other critical applications</h3></a></li><li><a class="ind-tile pic" href="fluids.html"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">→</text><text class="l" x="36" y="62">All</text></svg><h3>All fluids &amp; applications</h3></a></li></ul>
         </div>
         <figure class="challenge-visual reveal">
           <img src="assets/safety-reliability-sustainability.jpg" alt="Operators in protective suits and respirators" loading="lazy">
@@ -2208,7 +2268,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
     <div class="wrap">
       <div class="inner reveal">
         <p class="eyebrow">Made in Feyzin, France</p>
-        <h2 class="mif-title">From design to testing, the entire cycle is managed in-house.</h2>
+        <h2 class="mif-title">From design to testing, the entire cycle is managed <span style="white-space:nowrap">in-house.</span></h2>
         <p><a class="btn mif-btn" href="company.html#film"><svg viewBox="0 0 14 14" aria-hidden="true"><path fill="currentColor" d="M3 1l10 6-10 6z"/></svg>Watch our film</a></p>
       </div>
     </div>
@@ -2232,7 +2292,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
       <div class="lower">
         <div></div>
         <div class="find reveal">
-          <h3>Where to find us ?</h3>
+          <h3>Where to find us?</h3>
           <p>From its earliest days, descote has looked beyond borders. Present in more than 70 countries, our teams collaborate worldwide to serve our customers where they are.</p>
           <a class="btn" href="globally.html">Our network</a>
         </div>
@@ -2331,12 +2391,28 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
       });
     });
     // 15/12/2026 (visio, Nye [1:29:30]) : à la souris, les sous-menus apparaissent au passage, sans cliquer, en restant sur la page
-    var sides=window.matchMedia('(hover:hover) and (min-width:981px) and (min-height:560px)'), wait=0;
+    var sides=window.matchMedia('(hover:hover) and (min-width:981px) and (min-height:560px)'), wait=0, pts=[];
+    // 15/12 au soir (contrôle Police) : en allant en biais vers le sous-menu ouvert, la souris croise d'autres rubriques. Tant qu'elle
+    // avance vers lui (sa trajectoire des 160 dernières ms arrive dans le volet de gauche), on ne change pas de rubrique.
+    function pt(e){ pts.push([e.clientX,e.clientY,Date.now()]); if(pts.length>40) pts.shift(); }
+    function aims(){
+      var u=panel.querySelector('details[open] > ul'), t=Date.now(), p=pts.filter(function(q){ return t-q[2]<160; });
+      if(!u||p.length<2) return false;
+      var r=u.getBoundingClientRect(), a=p[0], b=p[p.length-1], dx=a[0]-b[0];
+      if(dx<2||a[0]<=r.right) return false;
+      var y=a[1]+(b[1]-a[1])*(a[0]-r.right)/dx;
+      return y>r.top-24&&y<r.bottom+24;
+    }
+    panel.addEventListener('mousemove',pt);
+    panel.addEventListener('mouseleave',function(){ clearTimeout(wait); });
     panel.querySelectorAll('.menu-list > li').forEach(function(li){
       var d=li.querySelector('details');
-      li.addEventListener('mouseenter',function(){
-        if(!sides.matches) return; clearTimeout(wait);
-        wait=setTimeout(function(){ if(d) d.open=true; else panel.querySelectorAll('details[open]').forEach(function(o){ o.open=false; }); },70);
+      li.addEventListener('mouseenter',function(e){
+        if(!sides.matches) return; clearTimeout(wait); pt(e);
+        wait=setTimeout(function go(){
+          if(aims()){ wait=setTimeout(go,80); return; }
+          if(d) d.open=true; else panel.querySelectorAll('details[open]').forEach(function(o){ o.open=false; });
+        },70);
       });
       if(d) d.querySelector('summary').addEventListener('focus',function(){ if(sides.matches) d.open=true; });   // clavier
     });

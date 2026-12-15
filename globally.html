@@ -1704,7 +1704,12 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 .fflip-foot{justify-content:center;text-align:center}
 @media (hover:none){.fflip-foot{display:none}}
 
+html[data-mode="nuit"] body.is-home .panel .btn.light{background:#fff;border-color:#fff;color:var(--red-deep)}
+html[data-mode="nuit"] body.is-home .panel .btn.light:hover{background:#231F20;border-color:#231F20;color:#fff}
+html[data-mode="nuit"] body .sent{background:#fff;color:#231F20}
 
+
+.nb{white-space:nowrap}
 .v31-anc{position:absolute;top:0;left:0;width:0;height:0}
 #explore{position:relative}
 
@@ -1748,7 +1753,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 .dm-p svg.pk-ball,.dm-p svg.pk-plug,.dm-p svg.pk-gate{height:38px}
 .dm-p.multi svg{height:32px}
 .dm-p svg.pk-check{height:34px}.dm-p.multi svg.pk-check{height:25px}
-.dm-p svg.pk-v31-tank-top,.dm-p svg.pk-v31-tank-bottom{height:50px}.dm-p svg.pk-v31-dn{height:40px}.dm-p svg.pk-v31-dn-max{height:56px}
+.dm-p svg.pk-v31-tank-top,.dm-p svg.pk-v31-tank-bottom{height:50px}
 .dm-t{min-width:0}
 .cf-front > .dm-t.seul b{font-size:calc(19.5px)}
 .dm-t b{display:block;font-weight:500;font-size:calc(18px);line-height:1.25;color:#231F20}
@@ -1778,7 +1783,10 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 @media (min-width:981px){html:not([data-mode="nuit"]) .dm-l{background:#fff content-box;padding:0 0 0 1px}}
 
 @media (hover:none),(max-width:980px){
-  .dm .dm-c,.dm .n6 .dm-c{height:auto;perspective:none;margin:0 -1px -1px 0}
+  .dm .dm-c,.dm .n6 .dm-c{height:auto;perspective:none;margin:0 -1px -1px 0;display:flex}
+  .dm .dm-c .cf-in{flex:1;min-width:0;height:auto}
+  .dm-line > .dm-band{display:flex;flex-direction:column}
+  .dm-line .dm-row{flex:1}
   .dm .dm-c .cf-in,.dm .dm-c:hover .cf-in,.dm .dm-c:focus .cf-in,.dm .dm-c:focus-within .cf-in{transform:none;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(35,31,32,.09)}
   .dm .cf-front,.dm .cf-back{position:relative;inset:auto;transform:none;-webkit-backface-visibility:visible;backface-visibility:visible;border:0;background:none}
   .dm .cf-front{flex:none;min-height:60px;padding:12px 16px 4px;gap:14px}
@@ -1812,6 +1820,13 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
   .i31-cases > li.i31-more.s3{grid-column:span 3}
   .i31-cases > li.i31-more.s3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}
 }
+@media (max-width:980px){
+  .i31-cases{container-type:inline-size}
+  @container (min-width:400px) and (max-width:627px){.i31-more.k2-2{grid-column:span 2}.i31-more.k2-2 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}}
+  @container (min-width:628px) and (max-width:841px){.i31-more.k3-2{grid-column:span 2}.i31-more.k3-2 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}.i31-more.k3-3{grid-column:span 3}.i31-more.k3-3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}}
+  @container (min-width:842px){.i31-more.k4-2{grid-column:span 2}.i31-more.k4-2 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}.i31-more.k4-3{grid-column:span 3}.i31-more.k4-3 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}.i31-more.k4-4{grid-column:span 4}.i31-more.k4-4 a.lcard{flex-direction:row;align-items:center;justify-content:space-between;min-height:0;padding:22px 28px}}
+  @container (min-width:400px){.i31-cases .lcard{padding-left:20px;padding-right:20px}.i31-cases .lcard h3{font-size:21px}}
+}
 .i31-sec .mosaic{margin-top:48px}
 
 .i31-fl-wrap{margin-top:44px}
@@ -1837,10 +1852,34 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 
 @media (min-width:981px){.callout-red.cert-line{margin-left:-40px;padding-left:36px}}
 
+
+.stats.stats-grid{margin-bottom:44px}
+@media (min-width:981px){
+  .stats.stats-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+  .stats.stats-grid .stat:nth-child(1){grid-column:1}
+  .stats.stats-grid .stat:nth-child(2){grid-column:2}
+  .stats.stats-grid .stat:nth-child(3){grid-column:3 / span 4}
+  .net ul{column-gap:40px}
+}
+@media (min-width:981px) and (max-width:1299px){.stats.stats-grid .stat span{letter-spacing:.05em}}   
+
+.legend i.office{border-radius:50%;background:#231F20;width:11px;height:11px;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line)}
+.worldmap .m.sg{stroke-width:.5}
+.map-wrap[data-filter="main"] .m.office{fill:#DCDCDC}
+
+html[data-mode="nuit"] .legend i.on{box-shadow:0 0 0 1px #DCDCDC}
+html[data-mode="nuit"] .legend i.office{box-shadow:0 0 0 2px #DCDCDC}
+
+@media (max-width:767px){.join-prose p{text-align:left;hyphens:manual;-webkit-hyphens:manual}}
+
+@media (max-width:980px){.co-duo .fig img{height:clamp(220px,60vw,480px);object-position:50% 0}}
+
+@media (min-width:981px) and (max-width:1099px){.cert-quality .cflip.cq{height:352px}}
+
 .iqf-req{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0}
-.iqf-req label{position:relative;display:block;width:calc(100% + 1px);margin:0}
+.iqf-req label{position:relative;display:flex;width:calc(100% + 1px);margin:0}
 .iqf-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.iqf-req span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
+.iqf-req span{flex:1 1 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
   font-size:17px;font-weight:500;color:#231F20;background:#fff;border:1px solid rgba(35,31,32,.18);transition:background .15s,color .15s,border-color .15s}
 .iqf-req label:hover span{border-color:#FF2222;color:#FF2222}
 .iqf-req input:checked + span{background:#FF2222;border-color:#FF2222;color:#fff}
@@ -1848,6 +1887,27 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 .iqf-req input:focus-visible + span{outline:2px solid #FF2222;outline-offset:2px}
 @media (max-width:980px){.iqf-req{grid-template-columns:repeat(2,minmax(0,1fr))}.iqf-req label:nth-child(n+3){margin-top:-1px}}
 @media (max-width:480px){.iqf-req{grid-template-columns:minmax(0,1fr)}.iqf-req label + label{margin-top:-1px}}
+
+
+
+.fflip-more{flex:none;margin:0;padding-top:4px;text-align:center;font-size:clamp(22px,1.7vw,26px);font-weight:500;line-height:1.25;color:#231F20}
+@media (hover:hover){.fflip{height:440px} .fflip-foot{padding-top:20px}}
+@media (max-width:640px) and (hover:hover){.fflip{height:400px}}
+
+html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted:#231F20;--line:rgba(35,31,32,.09)}
+
+
+@media (min-width:981px){
+  
+  .filterbar.selbar .fsel{min-width:0}
+  .filterbar.selbar .fsel select{min-width:0;width:100%;text-overflow:ellipsis}
+  
+  .search-page form{max-width:none;width:50%}
+}
+@media (min-width:981px) and (max-width:1289px){
+  
+  .filterbar.selbar .fsel span{min-height:42px;min-height:2lh;display:flex;align-items:flex-end}
+}
 </style></head>
 <body class="is-inner">
 <a class="skip" href="#top">Skip to content</a>
@@ -1913,11 +1973,11 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="stats">
+<div class="stats stats-grid">
           <div class="stat"><b>70+</b><span>countries served</span></div>
           <div class="stat"><b>9</b><span>repair shops</span></div>
           <div class="stat"><b>1</b><span>headquarters — Feyzin, France</span></div>
-        </div><div class="map-wrap" id="map" data-filter="all"><svg class="worldmap" viewBox="0 0 1000 481" role="img" aria-label="Descote worldwide presence">
+        </div><div class="map-wrap" id="map" data-filter="all"><svg class="worldmap" viewBox="0 0 1000 481" role="img" aria-label="descote worldwide presence">
 <path class="c" d="M992.4 339.5L993.3 338.8L994.0 340.0L992.8 342.1L990.8 342.6L989.4 342.1L989.6 340.4L991.2 339.0L992.4 339.5Z"><title>Fiji</title></path>
 <path class="c" d="M567.2 272.6L567.7 273.0L578.6 281.3L578.8 283.7L583.1 287.8L581.6 292.8L581.7 295.1L583.6 296.6L583.7 297.6L582.8 300.1L582.9 301.3L582.7 303.2L583.7 305.8L584.8 309.8L585.9 310.7L583.4 313.0L580.1 314.6L578.3 314.5L577.2 315.7L575.1 315.8L574.3 316.3L570.7 315.2L568.5 315.5L567.8 310.0L566.8 308.1L566.2 307.0L563.3 306.3L561.6 305.0L559.7 304.4L558.5 303.7L557.3 302.7L555.7 297.5L554.0 295.3L553.4 292.9L553.8 290.8L553.3 287.1L554.5 286.9L555.6 285.4L556.8 283.3L557.6 282.4L557.6 281.1L556.9 280.2L556.7 278.6L557.6 278.0L557.8 275.6L556.6 273.3L557.7 272.9L561.0 272.9L567.2 272.6Z"><title>Tanzania</title></path>
 <path class="c" d="M441.7 158.3L441.7 158.5L441.6 159.3L441.2 165.1L431.8 164.9L431.2 174.8L428.5 175.2L427.7 177.2L427.9 182.8L416.4 182.8L415.7 184.1L415.9 182.5L416.0 182.5L422.6 182.1L423.0 180.7L424.3 179.0L425.6 173.6L430.0 169.4L431.6 164.5L432.6 164.2L433.7 161.3L436.1 160.8L437.1 161.3L438.5 161.3L439.4 160.5L441.2 160.3L441.3 158.3L441.7 158.3Z"><title>W. Sahara</title></path>
@@ -2092,7 +2152,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 <circle class="m main" cx="482.2" cy="93.3" r="5"><title>descote International — Feyzin, France</title></circle>
 <circle class="m office" cx="808.8" cy="145.0" r="3.4"><title>Shanghai office — China</title></circle>
 <circle class="m office" cx="209.3" cy="147.7" r="3.4"><title>Baton Rouge office — USA</title></circle>
-<circle class="m on" cx="778.7" cy="263.2" r="3.4"><title>Singapore</title></circle>
+<rect class="m on sg" x="775.9" y="260.4" width="5.6" height="5.6" rx=".7"><title>Singapore</title></rect>
 </svg></div>
 <div class="filters" role="group" aria-label="Filter the map">
 <button type="button" data-f="all" aria-pressed="true">All contacts</button>
@@ -2104,6 +2164,7 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 <span><i class="on"></i>Countries shown on the map</span>
 <span><i class="repair"></i>Repair shops</span>
 <span><i class="main"></i>Headquarters — Feyzin, France</span>
+<span><i class="office"></i>Local offices</span>
 </div><div class="cols"><div><div class="net"><h2><span class="dot global"></span>Global presence: countries shown on the map</h2>
 <ul><li>Argentina</li><li>Australia</li><li>Austria</li><li>Bangladesh</li><li>Belgium</li><li>Brazil</li><li>Bulgaria</li><li>Canada</li><li>Chile</li><li>China</li><li>Colombia</li><li>Croatia</li><li>Czech Republic</li><li>Denmark</li><li>Ecuador</li><li>Egypt</li><li>Finland</li><li>France</li><li>Germany</li><li>Greece</li><li>Hungary</li><li>India</li><li>Indonesia</li><li>Ireland</li><li>Israel</li><li>Italy</li><li>Japan</li><li>Jordan</li><li>Kuwait</li><li>Malaysia</li><li>Mexico</li><li>Morocco</li><li>Netherlands</li><li>New Caledonia</li><li>New Zealand</li><li>Norway</li><li>Pakistan</li><li>Peru</li><li>Poland</li><li>Portugal</li><li>Qatar</li><li>Romania</li><li>Russia</li><li>Saudi Arabia</li><li>Serbia</li><li>Singapore</li><li>Slovak Republic</li><li>Slovenia</li><li>South Africa</li><li>South Korea</li><li>Spain</li><li>Sweden</li><li>Switzerland</li><li>Taiwan</li><li>Thailand</li><li>Tunisia</li><li>Turkey</li><li>United Arab Emirates</li><li>United Kingdom</li><li>USA</li><li>Uzbekistan</li><li>Venezuela</li><li>Vietnam</li></ul></div>
 <div class="net"><h2><span class="dot"></span>Repair shops</h2>
@@ -2220,12 +2281,28 @@ Stock, customization and after-sales for Asia-Pacific.</p></div></div></div></di
       });
     });
     // 15/12/2026 (visio, Nye [1:29:30]) : à la souris, les sous-menus apparaissent au passage, sans cliquer, en restant sur la page
-    var sides=window.matchMedia('(hover:hover) and (min-width:981px) and (min-height:560px)'), wait=0;
+    var sides=window.matchMedia('(hover:hover) and (min-width:981px) and (min-height:560px)'), wait=0, pts=[];
+    // 15/12 au soir (contrôle Police) : en allant en biais vers le sous-menu ouvert, la souris croise d'autres rubriques. Tant qu'elle
+    // avance vers lui (sa trajectoire des 160 dernières ms arrive dans le volet de gauche), on ne change pas de rubrique.
+    function pt(e){ pts.push([e.clientX,e.clientY,Date.now()]); if(pts.length>40) pts.shift(); }
+    function aims(){
+      var u=panel.querySelector('details[open] > ul'), t=Date.now(), p=pts.filter(function(q){ return t-q[2]<160; });
+      if(!u||p.length<2) return false;
+      var r=u.getBoundingClientRect(), a=p[0], b=p[p.length-1], dx=a[0]-b[0];
+      if(dx<2||a[0]<=r.right) return false;
+      var y=a[1]+(b[1]-a[1])*(a[0]-r.right)/dx;
+      return y>r.top-24&&y<r.bottom+24;
+    }
+    panel.addEventListener('mousemove',pt);
+    panel.addEventListener('mouseleave',function(){ clearTimeout(wait); });
     panel.querySelectorAll('.menu-list > li').forEach(function(li){
       var d=li.querySelector('details');
-      li.addEventListener('mouseenter',function(){
-        if(!sides.matches) return; clearTimeout(wait);
-        wait=setTimeout(function(){ if(d) d.open=true; else panel.querySelectorAll('details[open]').forEach(function(o){ o.open=false; }); },70);
+      li.addEventListener('mouseenter',function(e){
+        if(!sides.matches) return; clearTimeout(wait); pt(e);
+        wait=setTimeout(function go(){
+          if(aims()){ wait=setTimeout(go,80); return; }
+          if(d) d.open=true; else panel.querySelectorAll('details[open]').forEach(function(o){ o.open=false; });
+        },70);
       });
       if(d) d.querySelector('summary').addEventListener('focus',function(){ if(sides.matches) d.open=true; });   // clavier
     });
