@@ -1745,7 +1745,7 @@ html[data-mode="nuit"] body .sent{background:#fff;color:#231F20}
 .dm-l::before{content:"";border-style:solid;border-width:7px 4.5px 0;border-color:#FF2222 transparent transparent;margin-right:9px}
 .dm-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
 .dm .dm-c{height:74px;grid-column:span 2}
-.dm .n2 .dm-c{grid-column:span 3}
+.dm .n2 .dm-c,.dm .n4 .dm-c{grid-column:span 3}
 .dm .n6 .dm-c{grid-column:span 1;height:128px}
 .dm .cf-front{justify-content:flex-start;gap:20px;padding:8px 22px;color:#231F20}
 .dm-p{flex:none;display:flex;align-items:center;gap:7px;line-height:0}
@@ -1801,7 +1801,7 @@ html[data-mode="nuit"] body .sent{background:#fff;color:#231F20}
   .dm .n6{margin-top:18px}
 }
 @media (max-width:980px){.dm .n6 .dm-c{grid-column:span 2}}
-@media (max-width:640px){.dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-c,.dm .n2 .dm-c,.dm .n6 .dm-c{grid-column:auto}}
+@media (max-width:640px){.dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-c,.dm .n2 .dm-c,.dm .n4 .dm-c,.dm .n6 .dm-c{grid-column:auto}}
 @media (max-width:640px){.dm-line{display:block}.dm-line .dm-row{grid-template-columns:minmax(0,1fr)}.dm .dm-line .dm-c{grid-column:auto}}
 
 .ag{margin-top:34px}
@@ -2033,6 +2033,17 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
 
 @media (max-width:980px){.few.cover .gv-c .gv-ph{height:auto;aspect-ratio:4/3}}
 @media (max-width:640px){.few.cover .gm-row{grid-template-columns:minmax(0,1fr)}.few.cover .gm-row:has(.gv-c){--gv-n:40px}}
+
+.few.cover .gv-s{padding:6px 6px 0}
+.few.cover .gv-b{flex-basis:27%}
+@media (min-width:641px){
+  .few.cover .gm-row:has(.gv-s) .gv-0 .gv-ph{position:relative;box-sizing:content-box;padding-bottom:var(--gv-s)}
+  .few.cover .gm-row:has(.gv-s) .gv-0 .gv-ph img{position:absolute;inset:0;object-position:31% 50%}
+}
+@media (max-width:640px){.few.cover .gm-row .gv-c:has(.gv-b + .gv-b){--gv-n:56px}}
+@media (min-width:641px) and (max-width:980px){.few.cover .gv-b{flex-basis:33.333%}}
+@media (min-width:641px) and (max-width:1199px){.few.cover .gm-row:has(.gv-s) .gv-c{--gv-n:56px}}
+@media (min-width:641px) and (max-width:767px){.few.cover .gm-row:has(.gv-s) .gv-c{--gv-n:76px}}
 
 @media (max-width:385px){.gm-row:has(.gv-c){--gv-n:72px}}
 @media (max-width:385px),(min-width:981px) and (max-width:1080px){
