@@ -2012,6 +2012,14 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
   .gv-0:has(+ .gx) .gv-ph{margin:0}
 }
 
+@media (min-width:981px){
+  .gx.gv-0 .gv-ph{height:calc(var(--gx-h) + 44px + var(--gv-s))}
+  .gx-haut .gv-ph{padding:16px 14px 8px}
+  .gx-haut .gv-ph img{width:100%;height:100%}
+}
+@media (max-width:980px){.gx-iso.gv-0 .gv-ph{margin:calc(var(--gv-s) / 2) 0}}
+@media (min-width:641px) and (max-width:980px){.gx-haut.gv-0 .gv-ph{margin:calc(var(--gv-s) / 2) 0}}
+
 .few .gv-c .gv-ph{margin:0;padding:20px 14px 10px}
 .few.cover .gv-c .gv-ph{padding:0}
 .few.cover .gv-ph img{object-fit:cover}
