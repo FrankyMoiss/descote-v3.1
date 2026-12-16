@@ -1995,6 +1995,21 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
   .gv-0:has(+ .gx) .gv-ph{margin:0}
 }
 
+.few .gv-c .gv-ph{margin:0;padding:20px 14px 10px}
+.few.cover .gv-c .gv-ph{padding:0}
+.few.cover .gv-ph img{object-fit:cover}
+@media (min-width:981px){
+  .few .gm-row:has(.gv-c){--gv-n:36px}
+  .few .gm-row .gv-c{grid-column:span 2}
+  .few .gm-row .gv-c:last-child{box-shadow:1px 0 0 rgba(35,31,32,.09)}
+  .few .gv-c .gv-ph{height:322px}
+  .few.cover .gv-c .gv-ph{height:auto;aspect-ratio:4/3}
+}
+@media (min-width:981px) and (max-width:1439px){.few:not(.cover) .gv-c .gv-ph{height:382px}}
+
+@media (max-width:980px){.few.cover .gv-c .gv-ph{height:auto;aspect-ratio:4/3}}
+@media (max-width:640px){.few.cover .gm-row{grid-template-columns:minmax(0,1fr)}.few.cover .gm-row:has(.gv-c){--gv-n:40px}}
+
 @media (max-width:385px){.gm-row:has(.gv-c){--gv-n:72px}}
 @media (max-width:385px),(min-width:981px) and (max-width:1080px){
   .gv-t{padding-left:10px;padding-right:10px}
@@ -2074,7 +2089,7 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-cases few cover"><div class="gm-row"><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/pe-transport-wide.jpg" alt="Valves inside the protective housing of a rail tank car" loading="lazy" width="1600" height="900"></div><p class="gm-name">Road &amp; rail transport valves</p></div><div class="gm-back"><img class="gm-mini" src="assets/pe-transport-wide.jpg" alt="" loading="lazy" width="1600" height="900"><p class="gm-bname">Road &amp; rail transport valves</p><p class="gm-text">Bellows sealed angle valves for tank cars and road tankers, manual or actuated, with an optional internal safety check valve.</p><ul class="gm-v"><li><span>Manual valve</span><b>921</b></li><li><span>Manual valve + internal check valve</span><b>922/926</b></li><li><span>Pneumatic valve + internal check valve</span><b>925/926</b></li></ul></div></div></div><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/iso-container.jpg" alt="ISO tank container for liquefied hazardous gases" loading="lazy" width="640" height="372"></div><p class="gm-name">Valves for ISO containers</p></div><div class="gm-back"><img class="gm-mini" src="assets/iso-container.jpg" alt="" loading="lazy" width="640" height="372"><p class="gm-bname">Valves for ISO containers</p><p class="gm-text">Valves with our Dual Tek technology, also used on storage tanks, for road and rail transport of liquefied hazardous gases such as anhydrous HF and chlorine.</p></div></div></div><div class="gm-card" tabindex="0"><div class="gm-in"><div class="gm-front"><div class="gm-ph"><img src="assets/model-1000-vanne-entiere.jpg" alt="descote Model 1000 UF6 cylinder valve, held in gloved hands" loading="lazy" width="1600" height="1200"></div><p class="gm-name">UF6 valve – Model 1000</p></div><div class="gm-back"><img class="gm-mini" src="assets/model-1000-vanne-entiere.jpg" alt="" loading="lazy" width="1600" height="1200"><p class="gm-bname">UF6 valve – Model 1000</p><p class="gm-text">1-inch valve for UF6 cylinders.</p><p class="gm-go"><a href="solution-model-1000.html">See the UF6 valve<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div><p class="links fam-range"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-families"><h2 class="blk-title">Our solutions</h2><div class="fam-cases few cover"><div class="gm-row"><div class="gv-c gv-0"><div class="gv-ph"><img src="assets/pe-transport-wide.jpg" alt="Valves inside the protective housing of a rail tank car" loading="lazy" width="1600" height="900"></div><p class="gm-name">Road &amp; rail transport valves</p><details class="gv-d"><summary>Details</summary><div class="gv-t"><p class="gm-text">Bellows sealed angle valves for tank cars and road tankers, manual or actuated, with an optional internal safety check valve.</p><ul class="gm-v"><li><span>Manual valve</span><b>921</b></li><li><span>Manual valve + internal check valve</span><b>922/926</b></li><li><span>Pneumatic valve + internal check valve</span><b>925/926</b></li></ul></div></details></div><div class="gv-c gv-0"><div class="gv-ph"><img src="assets/iso-container.jpg" alt="ISO tank container for liquefied hazardous gases" loading="lazy" width="640" height="372"></div><p class="gm-name">Valves for ISO containers</p><details class="gv-d"><summary>Details</summary><div class="gv-t"><p class="gm-text">Valves with our Dual Tek technology, also used on storage tanks, for road and rail transport of liquefied hazardous gases such as anhydrous HF and chlorine.</p></div></details></div><div class="gv-c gv-0"><div class="gv-ph"><img src="assets/model-1000-vanne-entiere.jpg" alt="descote Model 1000 UF6 cylinder valve, held in gloved hands" loading="lazy" width="1600" height="1200"></div><p class="gm-name">UF6 valve – Model 1000</p><details class="gv-d"><summary>Details</summary><div class="gv-t"><p class="gm-text">1-inch valve for UF6 cylinders.</p><p class="gm-go"><a href="solution-model-1000.html">See the UF6 valve<span aria-hidden="true">&nbsp;→</span></a></p></div></details></div></div></div><p class="links fam-range"><a class="more" href="catalogue.html">See the whole valve range<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -2481,6 +2496,33 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
     });
   });
 })();
+</script>
+<script>
+/* V3.1, 16/12/2026 : une petite photo (souris, clavier ou doigt) met sa version en grand ; en quittant la case, la photo de départ revient */
+document.querySelectorAll('.gv-c').forEach(function(c){
+  var bs=[].slice.call(c.querySelectorAll('.gv-b')); if(!bs.length) return;
+  var lis=[].slice.call(c.querySelectorAll('.gm-v li[data-img]')), big=c.querySelector('.gv-ph img'), nom=c.querySelector('.gm-name'),
+      o={src:big.getAttribute('src'),alt:big.alt,nom:nom.innerHTML,i:bs.findIndex(function(b){return b.getAttribute('aria-pressed')==='true';})}, cur=-1, souris=false;
+  function show(i){
+    cur=i; var b=bs[i], m;
+    big.src=b?b.querySelector('img').getAttribute('src'):o.src;
+    big.alt=b?o.alt+', '+b.getAttribute('aria-label'):o.alt;
+    if(b){ nom.textContent=b.dataset.l+(b.dataset.m?' ':''); if(b.dataset.m){ m=document.createElement('b'); m.textContent=b.dataset.m; nom.appendChild(m); } }
+    else nom.innerHTML=o.nom;
+    var a=b?i:o.i;
+    bs.forEach(function(x,j){ x.setAttribute('aria-pressed',j===a?'true':'false'); });
+    lis.forEach(function(x,j){ x.classList.toggle('on',j===a); });
+  }
+  bs.forEach(function(b,i){
+    b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') show(i); });
+    b.addEventListener('pointerdown',function(e){ souris=e.pointerType==='mouse'; });
+    b.addEventListener('focus',function(){ if(b.matches(':focus-visible')) show(i); });
+    b.addEventListener('click',function(e){ show(!souris&&e.detail>0&&cur===i?-1:i); });   /* au doigt : un 2e toucher remet la photo de départ */
+  });
+  lis.forEach(function(li,i){ ['mouseenter','click'].forEach(function(t){ li.addEventListener(t,function(){ show(i); }); }); });
+  c.addEventListener('pointerleave',function(e){ if(e.pointerType==='mouse') show(-1); });
+  c.addEventListener('focusout',function(e){ if(!c.contains(e.relatedTarget)&&!c.matches(':hover')) show(-1); });
+});
 </script>
 
 </body>
