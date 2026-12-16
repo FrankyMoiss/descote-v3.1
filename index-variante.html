@@ -2073,6 +2073,8 @@ html[data-mode="nuit"] .legend i.office{box-shadow:0 0 0 2px #DCDCDC}
 
 
 
+.fflip{scroll-margin:calc(var(--nav-h) + 24px) 0 24px}
+
 .fflip-more{flex:none;margin:0;padding-top:4px;text-align:center;font-size:clamp(22px,1.7vw,26px);font-weight:500;line-height:1.25;color:#231F20}
 @media (hover:hover){.fflip{height:440px} .fflip-foot{padding-top:20px}}
 @media (max-width:640px) and (hover:hover){.fflip{height:400px}}
@@ -2090,6 +2092,35 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
 @media (min-width:981px) and (max-width:1289px){
   
   .filterbar.selbar .fsel span{min-height:42px;min-height:2lh;display:flex;align-items:flex-end}
+}
+
+
+@media (min-width:981px){
+  .gm-row:has(.gx) .gm-tm{grid-row:2;grid-column:4 / span 3}
+  .gm-row .gx.gx-wagon{grid-column:span 2;aspect-ratio:auto}
+  .gm-row .gm-card.gx .gm-front,.gm-row .gm-card.gx .gm-back{border-right-width:0;box-shadow:none}
+  .gm-row .gm-card.gx-uf6 .gm-front,.gm-row .gm-card.gx-uf6 .gm-back{border-right-width:1px}
+}
+@media (min-width:981px) and (hover:hover){
+  
+  .gx .gm-front .gm-ph img{width:auto;max-width:100%;height:calc((min(100vw,1440px) * 2 / 7 - 28px) * 9 / 16)}
+  .gx-wagon .gm-front .gm-ph img{width:100%}
+  .gx-uf6 .gm-front .gm-ph img{aspect-ratio:3/4;object-fit:cover;object-position:36% 50%}
+  .gx-iso .gm-front .gm-ph img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:46% 50%}
+}
+
+@media (min-width:981px) and (max-width:1240px) and (hover:hover){.gm-row .gm-card.gx{aspect-ratio:auto;height:420px}}
+
+@media (hover:none),(max-width:980px){
+  .gx-wagon,.gx-uf6{order:1}
+  .gm-row:has(.gx) .gm-tm{order:2}
+  .gx-wagon{grid-column:span 2}
+  .gx-wagon .gm-front .gm-ph{aspect-ratio:16/9;padding:14px 14px 10px}
+  .gx-iso .gm-front .gm-ph img{height:auto;aspect-ratio:5/4;object-fit:cover;object-position:46% 50%}
+}
+@media (max-width:640px){
+  .gx-uf6{grid-column:span 2}
+  .gx-uf6 .gm-front .gm-ph{aspect-ratio:4/3;padding:14px 14px 10px}
 }
 </style></head>
 <body class="is-home">
