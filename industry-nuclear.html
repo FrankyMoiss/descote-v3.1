@@ -1709,7 +1709,8 @@ html[data-mode="nuit"] body.is-home .panel .btn.light:hover{background:#231F20;b
 html[data-mode="nuit"] body .sent{background:#fff;color:#231F20}
 
 
-.nb{white-space:nowrap}
+.nb{white-space:nowrap;color:inherit !important}   
+html body .crumbs span.nb{margin:0;color:inherit}   
 .v31-anc{position:absolute;top:0;left:0;width:0;height:0}
 #explore{position:relative}
 
@@ -1728,7 +1729,25 @@ html[data-mode="nuit"] body .sent{background:#fff;color:#231F20}
 #explore .blk-v31-messages + .blk-list > .blk-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
 #tailor-made.blk-v31-tm .ptf-solo{margin-top:0}
 
-@media (max-width:560px){#on-site .ptile .ph{aspect-ratio:auto}}
+.cas-l{position:relative;transition:border-color .2s}
+.cas-l h3 a::after{content:"";position:absolute;inset:0;z-index:2}
+.cas-l:hover .case-fig img{transform:scale(1.04)}
+.cas-l:hover{border-color:#FF2222}
+.cas-l .go{margin-top:auto;padding-top:8px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--red-deep)}
+
+.une-photo .gallery{display:block !important;margin-top:12px}
+.une-photo .g-item{margin:0 !important;border:0}
+.une-photo .g-img{aspect-ratio:3 / 4;padding:0}
+.une-photo .g-img img{object-fit:cover}
+@media (min-width:981px){
+  .une-photo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto 1fr}
+  .une-photo .gallery{grid-column:1 / span 3;grid-row:1 / span 2;margin-top:0}
+  .une-photo .blk-title{grid-column:4 / span 3;grid-row:1;margin-left:44px}
+  .une-photo .links{grid-column:4 / span 3;grid-row:2;align-self:end;margin:0 0 0 44px;flex-direction:column;align-items:flex-start}
+}
+
+.ph-solution-tailor-made-valve-1 h1{font-size:clamp(23px,2.7vw,40px) !important;line-height:1.22 !important;max-width:min(100%,27em) !important}
+@media (max-width:980px){.ph-solution-tailor-made-valve-1 .ph-scrim{background:rgba(35,31,32,.6)}}   
 @media (max-width:980px){.msg3{grid-template-columns:1fr;gap:22px}.msg3 li{padding-right:0}}
 
 
@@ -1888,6 +1907,18 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 .worldmap .m.sg{stroke-width:.5}
 .map-wrap[data-filter="main"] .m.office{fill:#DCDCDC}
 
+@media (min-width:981px){
+  .gl-cols #subsidiaries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:calc(100% + 40px)}   
+  .gl-cols #subsidiaries .kicker{grid-column:1 / -1}
+  .gl-cols #subsidiaries .card + .card{margin:0 0 0 -1px}
+}
+@media (max-width:980px){
+  .cols.gl-cols{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .gl-cols > div{display:contents}
+  .gl-cols .net{margin-bottom:48px}
+  .gl-cols #subsidiaries{order:2}
+}
+
 html[data-mode="nuit"] .legend i.on{box-shadow:0 0 0 1px #DCDCDC}
 html[data-mode="nuit"] .legend i.office{box-shadow:0 0 0 2px #DCDCDC}
 
@@ -1897,17 +1928,30 @@ html[data-mode="nuit"] .legend i.office{box-shadow:0 0 0 2px #DCDCDC}
 
 @media (min-width:981px) and (max-width:1099px){.cert-quality .cflip.cq{height:352px}}
 
-.iqf-req{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0}
-.iqf-req label{position:relative;display:flex;width:calc(100% + 1px);margin:0}
-.iqf-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.iqf-req span{flex:1 1 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;line-height:1.25;
-  font-size:17px;font-weight:500;color:#231F20;background:#fff;border:1px solid rgba(35,31,32,.18);transition:background .15s,color .15s,border-color .15s}
-.iqf-req label:hover span{border-color:#FF2222;color:#FF2222}
-.iqf-req input:checked + span{background:#FF2222;border-color:#FF2222;color:#fff}
-.iqf-req label:has(input:checked){z-index:1}
-.iqf-req input:focus-visible + span{outline:2px solid #FF2222;outline-offset:2px}
-@media (max-width:980px){.iqf-req{grid-template-columns:repeat(2,minmax(0,1fr))}.iqf-req label:nth-child(n+3){margin-top:-1px}}
-@media (max-width:480px){.iqf-req{grid-template-columns:minmax(0,1fr)}.iqf-req label + label{margin-top:-1px}}
+#inquiry-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px !important;row-gap:32px;align-content:start;background:#F5F5F5;padding:40px}
+#inquiry-form .iqf-req{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:14px 29px;margin:0}
+#inquiry-form .iqf-req label{position:relative;display:flex;margin:0}
+#inquiry-form .iqf-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#inquiry-form .iqf-req span{display:flex;align-items:center;min-height:38px;padding:4px 16px;border:1px solid #FF2222;border-radius:25px;background:transparent;
+  color:#231F20;font-size:15px;line-height:1.25;transition:background .15s,color .15s}
+#inquiry-form .iqf-req label:hover span{color:#FF2222}
+#inquiry-form .iqf-req input:checked + span{background:#FF2222;color:#fff}
+#inquiry-form .iqf-req input:focus-visible + span{outline:2px solid #231F20;outline-offset:2px}
+#inquiry-form .field{gap:8px}
+#inquiry-form .field label{font-size:15px;letter-spacing:0;text-transform:none;font-weight:400;color:#231F20}
+#inquiry-form .field label small{float:right;font-size:15px;font-style:italic;letter-spacing:0;color:#231F20}
+#inquiry-form .field input,#inquiry-form .field textarea{width:100%;border:1px solid #DCDCDC;border-radius:0;background:#fff;color:#231F20;padding:0 14px;height:44px;font-size:17px}
+#inquiry-form .field textarea{height:277px;min-height:160px;padding:12px 14px}
+#inquiry-form .field input:focus,#inquiry-form .field textarea:focus{outline:2px solid #FF2222;outline-offset:1px;border-color:transparent}
+#inquiry-form .consent{margin:0}
+#inquiry-form .actions{flex-wrap:wrap}
+#inquiry-form .btn.solid{background:transparent;color:#FF2222;border:1px solid #FF2222;border-radius:0;min-height:54px;padding:0 40px;font-size:15px}
+#inquiry-form .btn.solid:hover{background:#FF2222;color:#fff}
+#inquiry-form .sent{background:#fff}
+.iq-side .card{background:#fff}
+html[data-mode="nuit"] body.is-inner #inquiry-form{--ink:#231F20;--body:#231F20;--muted:#231F20;--line:rgba(35,31,32,.09);color:#231F20}
+html[data-mode="nuit"] body.is-inner #inquiry-form .consent a{color:#FF2222}
+@media (max-width:640px){#inquiry-form{grid-template-columns:minmax(0,1fr);padding:28px 18px}#inquiry-form .iqf-req{gap:10px}}
 
 
 
@@ -1918,6 +1962,21 @@ html[data-mode="nuit"] .legend i.office{box-shadow:0 0 0 2px #DCDCDC}
 @media (max-width:640px) and (hover:hover){.fflip{height:400px}}
 
 html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted:#231F20;--line:rgba(35,31,32,.09)}
+
+
+.case-grid.case-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+.case-grid .case-fig img{height:auto;aspect-ratio:1 / 1;object-fit:cover}
+.case-grid .case-fig img[src$="pe-transport-wide.jpg"]{object-fit:contain;background:#fff}
+
+.case-grid .case-fig img[src$="cs-chlorine-storage-asia.jpg"]{object-position:50% 40%}
+.case-grid .case-fig img[src$="valve-range-installation-chlore.jpg"]{object-position:66% 50%}
+@media (max-width:600px){.case-grid.case-grid{grid-template-columns:minmax(0,1fr) !important}}
+
+h2.v31-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;padding:0;white-space:nowrap}
+h2.v31-sr::before,h2.v31-sr::after{content:none}
+
+
+@media (max-width:600px){.ph-case-studies .ph-img{object-position:37% 80% !important}}
 
 
 @media (min-width:981px){
@@ -1950,15 +2009,24 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
 @media (min-width:981px) and (max-width:1240px) and (hover:hover){.gm-row .gm-card.gx{aspect-ratio:auto;height:420px}}
 
 @media (hover:none),(max-width:980px){
-  .gx-wagon,.gx-uf6{order:1}
-  .gm-row:has(.gx) .gm-tm{order:2}
   .gx-wagon{grid-column:span 2}
   .gx-wagon .gm-front .gm-ph{aspect-ratio:16/9;padding:14px 14px 10px}
   .gx-iso .gm-front .gm-ph img{height:auto;aspect-ratio:5/4;object-fit:cover;object-position:54% 50%}
 }
+
+@media (min-width:641px) and (max-width:980px){
+  .gx-2020a,.gx-iso,.gx-uf6{order:1}
+  .gm-row:has(.gx) .gm-tm{order:2}
+  .gm-row .gx-haut.gv-0 .gv-ph{margin:0}
+  .gm-row .gx-uf6.gv-0 .gv-ph{margin:calc(var(--gv-s) / 2) 0}
+}
 @media (max-width:640px){
-  .gx-uf6{grid-column:span 2}
-  .gx-uf6 .gm-front .gm-ph{aspect-ratio:4/3;padding:14px 14px 10px}
+  .gx-2020a{grid-column:span 2}
+  .gm-row .gx-2020a .gv-ph{aspect-ratio:auto;height:calc((100vw - 56px) * 2 / 3)}
+  .gm-row .gx-2020a .gv-b{flex-basis:12.5%}
+  .gm-row .gx-iso.gv-0 .gv-ph{margin:0}
+  .gm-row .gx-uf6 .gv-ph{aspect-ratio:3/4;padding:18px 14px 12px}
+  .gm-row .gx-uf6 .gv-ph img{object-fit:cover;object-position:36% 50%}
 }
 
 
@@ -2172,7 +2240,7 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Solutions for this industry</h2><div class="ptf-pair"><div class="ptf ptf-div ptf-pe"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-es-equipment-solutions.svg" alt="descote ES Equipment Solutions" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>Bellows sealed globe valves 2100B and 4025, instrumentation and Dual Tek tank valves, UF6 valves (Model 1000) and steam jet ejectors.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li><li><a href="solution-model-1000.html">UF6 valve – Model 1000</a></li></ul><p class="ptf-go"><a href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div><div class="ptf ptf-div ptf-tm"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Valves and ejectors defined with you when no existing design fits.</p><p class="ptf-go"><a href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Solutions for this industry</h2><div class="ptf-pair"><div class="ptf ptf-div ptf-pe"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-es-equipment-solutions.svg" alt="descote ES Equipment Solutions" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>Bellows sealed globe valves 2100B and 4025, instrumentation and Dual Tek tank valves, UF6 valves (Model 1000) and steam jet ejectors.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li><li><a href="solution-model-1000.html">Valves for UF6 transportation</a></li></ul><p class="ptf-go"><a href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div><div class="ptf ptf-div ptf-tm"><div class="ptf-in"><div class="ptf-front"><img src="assets/logo-descote-ng-engineering-fond-sombre.svg" alt="descote NG Engineering" width="1326" height="356"></div><div class="ptf-back"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>Valves and ejectors defined with you when no existing design fits.</p><p class="ptf-go"><a href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></div></div></div></div>
       </div>
     </div>
   </section>
@@ -2188,7 +2256,7 @@ html[data-mode="nuit"] body.is-inner .fflip{--ink:#231F20;--body:#231F20;--muted
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-cases"><h2 class="blk-title">Proven in the field</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-nuclear-fuel-hf-1986.jpg" alt="Grey-painted piping and actuated valves on a skid in a process hall." loading="lazy" width="363" height="272"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Grey-painted piping and actuated valves on a skid in a process hall.</figcaption></figure><div class="case-body"><p class="meta">Europe · Hydrogen fluoride (HF), gas mixtures</p><h3>Nuclear fuel: HF service since 1986</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-nuclear-research-950.jpg" alt="Actuated instrumentation valve among the stainless tubing of a laboratory installation." loading="lazy" width="236" height="280"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><figcaption>Actuated instrumentation valve among the stainless tubing of a laboratory installation.</figcaption></figure><div class="case-body"><p class="meta">Europe · Heavy water, gases</p><h3>950 valves for a nuclear research facility</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true">&nbsp;→</span></a></p></div>
+<div class="blk blk-cases"><h2 class="blk-title">Case studies</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/v31-cas-combustible-nucleaire.jpg" alt="Grey-painted piping and actuated valves on a skid in a process hall." loading="lazy" width="1240" height="1240"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Grey-painted piping and actuated valves on a skid in a process hall.</figcaption></figure><div class="case-body"><p class="meta">Europe · Hydrogen fluoride (HF), gas mixtures</p><h3>Nuclear fuel: HF service since 1986</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/v31-cas-recherche-nucleaire.jpg" alt="Actuated instrumentation valve among the stainless tubing of a laboratory installation." loading="lazy" width="1240" height="1240"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16"></text><text class="s" x="36" y="44" font-size="30">+</text><text class="l" x="36" y="62">Other</text></svg><figcaption>Actuated instrumentation valve among the stainless tubing of a laboratory installation.</figcaption></figure><div class="case-body"><p class="meta">Europe · Heavy water, gases</p><h3>950 valves for a nuclear research facility</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
