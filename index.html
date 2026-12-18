@@ -1941,6 +1941,27 @@ html body .crumbs span.nb{margin:0;color:inherit}
 @media (max-width:980px){.ix-row li + li{border-left:0}}
 @media (max-width:640px){.ix-row li{padding:20px 8px 14px;gap:12px}.ix-row svg{width:78%;stroke-width:1.8}.ix-row span{font-size:calc(15px)}}
 
+.ix-row li.ix-c{display:block;padding:0;perspective:1400px;outline:none}
+.ix-c .ix-in{display:grid;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.ix-c:hover .ix-in,.ix-c:focus .ix-in,.ix-c:focus-within .ix-in{transform:rotateY(180deg)}
+.ix-c .ix-f,.ix-c .ix-b{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;color:#231F20;text-align:center}
+.ix-c .ix-f{gap:16px;padding:26px 20px 20px}
+.ix-c .ix-b{transform:rotateY(180deg);padding:22px 14px 24px}
+.ix-v{width:fit-content;max-width:100%;margin:0 auto}
+.ix-v img{display:block;height:clamp(190px,19vw,280px);width:auto;max-width:100%;object-fit:contain}
+.ix-fl{display:block;position:relative;height:14px;margin-top:10px;border-left:2px solid #FF2222;border-right:2px solid #FF2222}
+.ix-fl i{position:absolute;left:2px;right:2px;top:6px;height:2px;background:#FF2222}
+.ix-fl::before,.ix-fl::after{content:"";position:absolute;top:2px;width:10px;height:10px;background:#FF2222}
+.ix-fl::before{left:1px;clip-path:polygon(0 50%,100% 0,100% 100%)}
+.ix-fl::after{right:1px;clip-path:polygon(0 0,100% 50%,0 100%)}
+.ix-c .ix-t{display:block;margin-top:14px;color:#FF2222;font-weight:600;font-size:max(15px,min(1.3vw,19px));line-height:1.2;letter-spacing:.02em}
+.ix-c .ix-s{display:block;margin-top:6px;font-style:normal;font-weight:400;color:#231F20;font-size:max(14px,min(1.1vw,16px));line-height:1.35}
+@media (max-width:640px){.ix-row:has(.ix-c){grid-template-columns:1fr}
+  .ix-row:has(.ix-c) li + li{border-left:1px solid rgba(35,31,32,.09);border-top:0}
+  .ix-row:has(.ix-c) svg{width:150px}.ix-row:has(.ix-c) .ix-f span{font-size:calc(17px)}
+  .ix-v img{height:210px}.ix-c .ix-t{font-size:calc(17px)}.ix-c .ix-s{font-size:calc(15px)}}
+@media (prefers-reduced-motion:reduce){.ix-c .ix-in{transition:none}}
+
 
 .dm-l{display:flex;align-items:center;height:28px;margin:0;font-size:calc(15.5px);font-weight:500;line-height:1;color:var(--ink)}
 .dm-l::before{content:"";border-style:solid;border-width:7px 4.5px 0;border-color:#FF2222 transparent transparent;margin-right:9px}
