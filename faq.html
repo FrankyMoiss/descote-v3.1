@@ -505,6 +505,7 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .card{background:var(--paper-soft);border:1px solid var(--line);border-radius:var(--r);padding:28px 30px}
 .card h3{font-size:15.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:14px}
 .card p{font-size:18.5px;line-height:1.6;color:var(--ink);white-space:pre-line}
+.card p .btn{line-height:1.45}   
 .card a{color:var(--red-deep)}
 .card + .card{margin-top:20px}
 
@@ -520,7 +521,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .consent{grid-column:1 / -1;display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:var(--body);line-height:1.5}
 .consent input{margin-top:3px;accent-color:var(--red-deep)}
 .consent a{color:var(--red-deep)}
-.form .actions{grid-column:1 / -1;display:flex;align-items:center;gap:18px}
+.form .actions{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.form .actions .btn{flex:0 0 auto;white-space:nowrap}   
 .form .note{font-size:16px;color:var(--muted)}
 .btn.solid{background:var(--red-deep);border-color:var(--red-deep);color:#fff}
 .btn.solid:hover{background:var(--ink);border-color:var(--ink)}
@@ -545,8 +547,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .map-wrap[data-filter="main"] .m.on{fill:#DCDCDC}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
 .filters button{
-  padding:10px 16px;border:1px solid var(--line);border-radius:3px;background:#fff;
-  font-size:15.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:500;color:var(--body);
+  padding:9px 14px;border:1px solid var(--line);border-radius:3px;background:#fff;
+  font-size:15.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--body);
   transition:color .2s,border-color .2s,background .2s;
 }
 .filters button:hover{color:var(--ink);border-color:rgba(35,31,32,.3)}
@@ -1135,6 +1137,8 @@ table.range td{color:var(--body)}
   .blk-text .lead,.blk-text .spec li,.blk .lead,.copy p,.callout p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
   .lead.big{text-align:left}
   .blk-text .lead-1{hyphens:manual;-webkit-hyphens:manual}   
+  
+  .prose-blk p,.prose-blk li,.legal-list p,.faq .qa .a p,.faq .qa .a li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 }
 
 .blk-tabgroup .xtabs > .tablist{margin-bottom:44px}
@@ -1149,6 +1153,11 @@ table.range td{color:var(--body)}
 .prose ul{list-style:none;padding-left:22px}
 .prose ul li{position:relative}
 .prose ul li::before{content:"";position:absolute;left:-20px;top:calc(.8em - 5px);width:0;height:0;border-style:solid;
+  border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--red)}
+
+.qa .a ul{list-style:none}
+.qa .a ul li{position:relative}
+.qa .a ul li::before{content:"";position:absolute;left:-20px;top:calc(.8em - 5px);width:0;height:0;border-style:solid;
   border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--red)}
 
 .blk-title{position:relative;font-size:max(28px,min(2.9vw,42px));max-width:24ch}
@@ -1314,7 +1323,7 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
   
   .lit-chips{display:grid !important;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 !important;margin-bottom:-1px !important;align-items:stretch !important}
   .lit-chips .fl{grid-column:1 / -1;margin:0 0 8px}
-  .lit-chips button{border-radius:0 !important;margin:0 -1px 0 0;padding:11px 8px !important;text-align:center}
+  .lit-chips button{border-radius:0 !important;margin:0 -1px 0 0;padding:9px 8px !important;text-align:center}   
   .lit-chips + .lit-chips{margin-top:18px}
   
   .filterbar.chipsbar:not(.lit-chips),.filters{display:grid !important;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 !important;align-items:stretch}
@@ -1920,6 +1929,8 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 @media (min-width:981px){html body .i31-wide.mosaic{grid-template-columns:minmax(0,1fr) !important}}   
 
 
+.legal-blk h3.legal-sub{font-size:20px;font-weight:500;color:var(--ink);line-height:1.4;margin:22px 0 8px}
+
 .figures.figs-xl .fig-n b{font-size:clamp(60px,6.6vw,96px)}
 .figures.figs-xl .fig-n span{font-size:clamp(21px,1.65vw,26px);line-height:1.4;max-width:30ch;color:var(--ink)}
 @media (max-width:980px){.figures.figs-xl .fig-n span{font-size:22px}}
@@ -2221,7 +2232,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-faq"><div class="filterable"><div class="filterbar chipsbar" role="group" aria-label="Filter by theme"><button type="button" data-key="theme" data-value="" aria-pressed="true">All</button><button type="button" data-key="theme" data-value="Technology" aria-pressed="false">Technology</button><button type="button" data-key="theme" data-value="Selection" aria-pressed="false">Selection</button><button type="button" data-key="theme" data-value="Certifications" aria-pressed="false">Certifications</button><button type="button" data-key="theme" data-value="Quality" aria-pressed="false">Quality</button><button type="button" data-key="theme" data-value="Service" aria-pressed="false">Service</button><span class="filter-count" aria-live="polite"></span></div><div class="faq filter-items"><details class="qa" data-theme="Technology"><summary>Why a bellows sealed globe valve for hazardous fluids?</summary><div class="a"><p>The stem, the usual leak path, is sealed by a welded multi-ply metal bellows, backed up by a packing.</p></div></details><details class="qa" data-theme="Technology"><summary>2100 or 2500 series: what is the difference?</summary><div class="a"><p>In the 2100, the bellows is protected from the flow, inside the bonnet. In the 2500, the bellows is in the flow, which suits fluids that polymerize or crystallize.</p></div></details><details class="qa" data-theme="Technology"><summary>Can a globe valve replace a gate, plug or ball valve?</summary><div class="a"><p>With descote valves, it is possible. descote offers flanged globe valves in two face-to-face patterns:</p><ul><li><strong>GVF pattern</strong>: standard globe valve face-to-face</li><li><strong>PVF pattern</strong>: gate, plug and ball valve face-to-face</li></ul><p>With the PVF pattern, a descote globe valve fits directly in place of an existing plug or gate valve, with no modification to the piping.</p></div></details><details class="qa" data-theme="Selection"><summary>Which fluids do you handle?</summary><div class="a"><p>Mainly hazardous fluids where a small leak can cause serious harm (ASME B31.3 Category M), such as chlorine, hydrogen chloride (HCl), phosgene, hydrogen fluoride (HF) and hydrogen cyanide (HCN); also bromine, hydrogen, ethylene oxide, molten salts and ammonia. For any other fluid, send us its safety data sheet.</p></div></details><details class="qa" data-theme="Selection"><summary>What do you need to prepare a quotation?</summary><div class="a"><p>Fluid, water content, design pressure and temperatures, size, class, end connections, actuation, applicable standards and country of installation.</p></div></details><details class="qa" data-theme="Selection"><summary>Can you build to our own specification?</summary><div class="a"><p>Yes, including your country's codes; any deviation is agreed before manufacture. Earlier on, we can help with sizing and material selection.</p></div></details><details class="qa" data-theme="Certifications"><summary>Do your chlorine valves meet Euro Chlor recommendations?</summary><div class="a"><p>Models 2100B, 2100BAT and 2100BAC are Euro Chlor approved (GEST 17/492), within defined sizes and classes. Approval certificates on request.</p></div></details><details class="qa" data-theme="Certifications"><summary>Are your valves rated for safety integrity level (SIL)?</summary><div class="a"><p>Series 1500, 2100, 2500, 4025 and 2200/2300, and our actuators, are SIL 3 capable according to IEC 61508:2010, certified by exida. The SIL of your safety function is calculated on the whole loop.</p></div></details><details class="qa" data-theme="Certifications"><summary>Do your valves meet fugitive emission standards?</summary><div class="a"><p>Models 2100B, 2100BAT, 2200 &amp; 2300, 2500, 3100 &amp; 3500, 2100HF, 2100HFAT and 7300HF are certified to ISO 15848-1 (class AH-CO3) and VDI 2440 (TA-Luft).</p></div></details><details class="qa" data-theme="Certifications"><summary>Do you supply valves for HF alkylation units?</summary><div class="a"><p>Yes. descote valves are listed for UOP and ConocoPhillips HF alkylation units.</p></div></details><details class="qa" data-theme="Quality"><summary>How is each valve tested?</summary><div class="a"><p>Every valve undergoes radiography, ultrasonic, magnetic particle and liquid penetrant testing of welds and machined parts, wall thickness, dimensional, surface finish and hardness checks, then shell and seat tests. For the most critical applications, we also offer positive material identification (PMI) and helium leak and fugitive emission testing.</p></div></details><details class="qa" data-theme="Quality"><summary>What documents come with each valve?</summary><div class="a"><p>A Manufacturer Data Report tied to the valve's unique serial number, with EN 10204 3.1 material certificates and test results.</p></div></details><details class="qa" data-theme="Service"><summary>How do I order spare parts?</summary><div class="a"><p>Quote your valve's serial number: we identify the genuine parts that match it.</p></div></details><details class="qa" data-theme="Service"><summary>Can I return a valve for repair?</summary><div class="a"><p>Yes. Valves returned from hazardous service must be decontaminated first: contact us for the return procedure. A repair shop close to your plant may also help.</p></div></details></div></div></div>
+<div class="blk blk-faq"><div class="filterable"><div class="filterbar chipsbar" role="group" aria-label="Filter by theme"><button type="button" data-key="theme" data-value="" aria-pressed="true">All</button><button type="button" data-key="theme" data-value="Technology" aria-pressed="false">Technology</button><button type="button" data-key="theme" data-value="Selection" aria-pressed="false">Selection</button><button type="button" data-key="theme" data-value="Certifications" aria-pressed="false">Certifications</button><button type="button" data-key="theme" data-value="Quality" aria-pressed="false">Quality</button><button type="button" data-key="theme" data-value="Service" aria-pressed="false">Service</button><span class="filter-count" aria-live="polite"></span></div><div class="faq filter-items"><details class="qa" data-theme="Technology"><summary>Why a bellows sealed globe valve for hazardous fluids?</summary><div class="a"><p>The stem, the usual leak path, is sealed by a welded multi-ply metal bellows, backed up by a packing.</p></div></details><details class="qa" data-theme="Technology"><summary>2100 or 2500 series: what is the difference?</summary><div class="a"><p>In the 2100, the bellows is protected from the flow, inside the bonnet. In the 2500, the bellows is in the flow, which suits fluids that polymerize or crystallize.</p></div></details><details class="qa" data-theme="Technology"><summary>Can a globe valve replace a gate, plug or ball valve?</summary><div class="a"><p>With descote valves, it is possible. descote offers flanged globe valves in two face-to-face patterns:</p><ul><li><strong>GVF pattern</strong>: standard globe valve face-to-face</li><li><strong>PVF pattern</strong>: gate, plug and ball valve face-to-face</li></ul><p>With the PVF pattern, a descote globe valve fits directly in place of an existing plug or gate valve, with no modification to the piping.</p></div></details><details class="qa" data-theme="Selection"><summary>Which fluids do you handle?</summary><div class="a"><p>Mainly hazardous fluids where a small leak can cause serious harm (ASME B31.3 Category M), such as chlorine, hydrogen chloride (HCl), phosgene, hydrogen fluoride (HF) and hydrogen cyanide (HCN); also bromine, hydrogen, ethylene oxide, molten salts and ammonia. For any other fluid, send us its safety data sheet.</p></div></details><details class="qa" data-theme="Selection"><summary>What do you need to prepare a quotation?</summary><div class="a"><p>Fluid, water content, design pressure and temperatures, size, class, end connections, actuation, applicable standards and country of installation.</p></div></details><details class="qa" data-theme="Selection"><summary>Can you build to our own specification?</summary><div class="a"><p>Yes, including your country's codes; any deviation is agreed before manufacture. Earlier on, we can help with sizing and material selection.</p></div></details><details class="qa" data-theme="Certifications"><summary>Do your chlorine valves meet Euro Chlor recommendations?</summary><div class="a"><p>Models 2100B, 2100BAT and 2100BAC are Euro Chlor approved (GEST 17/492), within defined sizes and classes. Approval certificates on request.</p></div></details><details class="qa" data-theme="Certifications"><summary>Are your valves rated for safety integrity level (SIL)?</summary><div class="a"><p>Series 1500, 2100, 2500, 4025 and 2200/2300, and our actuators, are SIL 3 capable according to IEC 61508:2010, certified by exida. The SIL of your safety function is calculated on the whole loop.</p></div></details><details class="qa" data-theme="Certifications"><summary>Do your valves meet fugitive emission standards?</summary><div class="a"><p>Models 2100B, 2100BAT, 2200 &amp; 2300, 2500, 3100 &amp; 3500, 2100HF, 2100HFAT and 7300HF are certified to EN ISO 15848-1 (class AH-CO3) and VDI 2440 (TA Luft).</p></div></details><details class="qa" data-theme="Certifications"><summary>Do you supply valves for HF alkylation units?</summary><div class="a"><p>Yes. descote valves are listed for UOP and ConocoPhillips HF alkylation units.</p></div></details><details class="qa" data-theme="Quality"><summary>How is each valve tested?</summary><div class="a"><p>Every valve undergoes radiography, ultrasonic, magnetic particle and liquid penetrant testing of welds and machined parts, wall thickness, dimensional, surface finish and hardness checks, then shell and seat tests. For the most critical applications, we also offer positive material identification (PMI) and helium leak and fugitive emission testing.</p></div></details><details class="qa" data-theme="Quality"><summary>What documents come with each valve?</summary><div class="a"><p>A Manufacturer Data Report tied to the valve's unique serial number, with EN 10204 3.1 material certificates and test results.</p></div></details><details class="qa" data-theme="Service"><summary>How do I order spare parts?</summary><div class="a"><p>Quote your valve's serial number: we identify the genuine parts that match it.</p></div></details><details class="qa" data-theme="Service"><summary>Can I return a valve for repair?</summary><div class="a"><p>Yes. Valves returned from hazardous service must be decontaminated first: contact us for the return procedure. A repair shop close to your plant may also help.</p></div></details></div></div></div>
       </div>
     </div>
   </section>
@@ -2258,7 +2269,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
           </div>
           <nav class="foot-nav" aria-label="Resources">
             <ul>
-              <li><a href="quality-certification.html">Certifications</a></li>
+              <li><a href="quality-certification.html">Certifications &amp; approvals</a></li>
               <li><a href="literature.html">Literature</a></li>
               <li><a href="faq.html">FAQ</a></li>
               <li><a href="after-sales.html">After sales</a></li>

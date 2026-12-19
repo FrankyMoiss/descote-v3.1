@@ -505,6 +505,7 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .card{background:var(--paper-soft);border:1px solid var(--line);border-radius:var(--r);padding:28px 30px}
 .card h3{font-size:15.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:14px}
 .card p{font-size:18.5px;line-height:1.6;color:var(--ink);white-space:pre-line}
+.card p .btn{line-height:1.45}   
 .card a{color:var(--red-deep)}
 .card + .card{margin-top:20px}
 
@@ -520,7 +521,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .consent{grid-column:1 / -1;display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:var(--body);line-height:1.5}
 .consent input{margin-top:3px;accent-color:var(--red-deep)}
 .consent a{color:var(--red-deep)}
-.form .actions{grid-column:1 / -1;display:flex;align-items:center;gap:18px}
+.form .actions{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.form .actions .btn{flex:0 0 auto;white-space:nowrap}   
 .form .note{font-size:16px;color:var(--muted)}
 .btn.solid{background:var(--red-deep);border-color:var(--red-deep);color:#fff}
 .btn.solid:hover{background:var(--ink);border-color:var(--ink)}
@@ -545,8 +547,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .map-wrap[data-filter="main"] .m.on{fill:#DCDCDC}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
 .filters button{
-  padding:10px 16px;border:1px solid var(--line);border-radius:3px;background:#fff;
-  font-size:15.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:500;color:var(--body);
+  padding:9px 14px;border:1px solid var(--line);border-radius:3px;background:#fff;
+  font-size:15.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--body);
   transition:color .2s,border-color .2s,background .2s;
 }
 .filters button:hover{color:var(--ink);border-color:rgba(35,31,32,.3)}
@@ -1135,6 +1137,8 @@ table.range td{color:var(--body)}
   .blk-text .lead,.blk-text .spec li,.blk .lead,.copy p,.callout p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
   .lead.big{text-align:left}
   .blk-text .lead-1{hyphens:manual;-webkit-hyphens:manual}   
+  
+  .prose-blk p,.prose-blk li,.legal-list p,.faq .qa .a p,.faq .qa .a li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 }
 
 .blk-tabgroup .xtabs > .tablist{margin-bottom:44px}
@@ -1149,6 +1153,11 @@ table.range td{color:var(--body)}
 .prose ul{list-style:none;padding-left:22px}
 .prose ul li{position:relative}
 .prose ul li::before{content:"";position:absolute;left:-20px;top:calc(.8em - 5px);width:0;height:0;border-style:solid;
+  border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--red)}
+
+.qa .a ul{list-style:none}
+.qa .a ul li{position:relative}
+.qa .a ul li::before{content:"";position:absolute;left:-20px;top:calc(.8em - 5px);width:0;height:0;border-style:solid;
   border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--red)}
 
 .blk-title{position:relative;font-size:max(28px,min(2.9vw,42px));max-width:24ch}
@@ -1314,7 +1323,7 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#DCDCD
   
   .lit-chips{display:grid !important;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 !important;margin-bottom:-1px !important;align-items:stretch !important}
   .lit-chips .fl{grid-column:1 / -1;margin:0 0 8px}
-  .lit-chips button{border-radius:0 !important;margin:0 -1px 0 0;padding:11px 8px !important;text-align:center}
+  .lit-chips button{border-radius:0 !important;margin:0 -1px 0 0;padding:9px 8px !important;text-align:center}   
   .lit-chips + .lit-chips{margin-top:18px}
   
   .filterbar.chipsbar:not(.lit-chips),.filters{display:grid !important;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 !important;align-items:stretch}
@@ -1920,6 +1929,8 @@ html body .i31-more a.lcard:hover{background:#231F20;border-color:#231F20}
 @media (min-width:981px){html body .i31-wide.mosaic{grid-template-columns:minmax(0,1fr) !important}}   
 
 
+.legal-blk h3.legal-sub{font-size:20px;font-weight:500;color:var(--ink);line-height:1.4;margin:22px 0 8px}
+
 .figures.figs-xl .fig-n b{font-size:clamp(60px,6.6vw,96px)}
 .figures.figs-xl .fig-n span{font-size:clamp(21px,1.65vw,26px);line-height:1.4;max-width:30ch;color:var(--ink)}
 @media (max-width:980px){.figures.figs-xl .fig-n span{font-size:22px}}
@@ -2222,7 +2233,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
 <div class="blk prose-blk prose legal-blk"><h2 class="blk-title">Personal information</h2>
-<p>When you submit the contact form, descote may store: your surname, first name and e-mail address.</p>
+<p>When you submit the contact form, descote may store: your surname, first name and email address.</p>
 <p>Your consent is confirmed as soon as you submit the contact form. The form can only be validated if the box certifying your consent has been ticked.</p>
 </div>
       </div>
@@ -2233,7 +2244,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
 <div class="blk prose-blk prose legal-blk"><h2 class="blk-title">Browsing information (cookies)</h2>
-<p>descote does not collect any personal data when you browse this site. Your IP address is completely anonymised and it is impossible to geolocate you.</p>
+<p>descote does not collect any personal data when you browse this site. Your IP address is completely anonymized and it is impossible to geolocate you.</p>
 <p>The only data we store is:</p>
 <ul>
 <li>the source of your visit (search engines, social networks, links, etc.)</li>
@@ -2280,7 +2291,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
       <div class="inner">
 <div class="blk prose-blk prose legal-blk"><h2 class="blk-title">Who has access to your data?</h2>
 <p>descote staff may have internal access to your data.</p>
-<p>Unless you object, we may also be asked to pass on your data to our partners in order to carry out the tasks you have entrusted to us. These people may contact you directly using the contact details you have given us. They are not authorised to use your personal information other than for these purposes, and are required to keep it confidential.</p>
+<p>Unless you object, we may also be asked to pass on your data to our partners in order to carry out the tasks you have entrusted to us. These people may contact you directly using the contact details you have given us. They are not authorized to use your personal information other than for these purposes, and are required to keep it confidential.</p>
 </div>
       </div>
     </div>
@@ -2290,8 +2301,8 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
 <div class="blk prose-blk prose legal-blk"><h2 class="blk-title">Where is your data stored?</h2>
-<p>We use various security procedures to ensure the best possible protection for your personal data. Your personal data is stored in a secure, controlled computer area that is protected against unauthorised access. We also use the SSL encryption protocol on all pages of the https://www.descote.com website.</p>
-<p>The aim of these measures is to minimise the risk of unauthorised access to your data. However, there is no such thing as zero risk.</p>
+<p>We use various security procedures to ensure the best possible protection for your personal data. Your personal data is stored in a secure, controlled computer area that is protected against unauthorized access. We also use the SSL encryption protocol on all pages of the https://www.descote.com website.</p>
+<p>The aim of these measures is to minimize the risk of unauthorized access to your data. However, there is no such thing as zero risk.</p>
 </div>
       </div>
     </div>
@@ -2312,7 +2323,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
 <div class="blk prose-blk prose legal-blk"><h2 class="blk-title">How can you access your data?</h2>
-<p>If you identify an error in your personal data, or if you consider them to be incomplete or inappropriate, you may ask us to correct, complete or delete them. You can contact us by e-mail (info@descote.com), by telephone on +33 4 72 89 25 00, or by post at descote, 9 Av. Jean Jaurès Rue des Frères Lumière, 69320 Feyzin – France to ask us to take the necessary action.</p>
+<p>If you identify an error in your personal data, or if you consider them to be incomplete or inappropriate, you may ask us to correct, complete or delete them. You can contact us by email (info@descote.com), by telephone on +33 4 72 89 25 00, or by post at descote, 9 Av. Jean Jaurès, Rue des Frères Lumière, 69320 Feyzin – France to ask us to take the necessary action.</p>
 </div>
       </div>
     </div>
@@ -2322,7 +2333,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
 <div class="blk prose-blk prose legal-blk"><h2 class="blk-title">How can I unsubscribe from our communications?</h2>
-<p>You can unsubscribe from our e-mails at any time by clicking on the "Change your preferences" or "Unsubscribe from all lists" links. You will find these links at the bottom of all our marketing and sales e-mails. You can also contact us by e-mail (info@descote.com), by telephone on +33 4 72 89 25 00 or by post at descote, 9 Av. Jean Jaurès Rue des Frères Lumière, 69320 Feyzin – France. We will continue to send you e-mails unless you change your mind or notify us otherwise.</p></div>
+<p>You can unsubscribe from our emails at any time by clicking on the "Change your preferences" or "Unsubscribe from all lists" links. You will find these links at the bottom of all our marketing and sales emails. You can also contact us by email (info@descote.com), by telephone on +33 4 72 89 25 00 or by post at descote, 9 Av. Jean Jaurès, Rue des Frères Lumière, 69320 Feyzin – France. We will continue to send you emails unless you change your mind or notify us otherwise.</p></div>
       </div>
     </div>
   </section>
@@ -2351,7 +2362,7 @@ h2.v31-sr::before,h2.v31-sr::after{content:none}
           </div>
           <nav class="foot-nav" aria-label="Resources">
             <ul>
-              <li><a href="quality-certification.html">Certifications</a></li>
+              <li><a href="quality-certification.html">Certifications &amp; approvals</a></li>
               <li><a href="literature.html">Literature</a></li>
               <li><a href="faq.html">FAQ</a></li>
               <li><a href="after-sales.html">After sales</a></li>
